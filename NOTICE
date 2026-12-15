@@ -1,0 +1,11 @@
+AgentRule-Auditor-4B
+Copyright 2026 the AgentRule-Auditor-4B author
+
+The code in this repository is licensed under the Apache License, Version 2.0 (LICENSE).
+It was written with AI coding assistance (Claude Code); see docs/PROVENANCE.md.
+
+Material under other terms is listed in docs/LICENSING.md, in particular:
+- release/benchmark/: third-party excerpts under their source licences (release/benchmark/THIRD_PARTY_NOTICES.md),
+  annotations under CC BY 4.0 (release/benchmark/LICENSE.md);
+- docs/supplementary/: quoted excerpts under their source licences (docs/supplementary/THIRD_PARTY_NOTICES.md);
+- adapter weights (distributed separately): Apache-2.0, with the licensing note in release/hf/NOTICE.

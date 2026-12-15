@@ -1,0 +1,98 @@
+{
+ "hf": {
+  "initiating_rule_citing_comments": 268,
+  "human_gate": {
+   "kept": 136,
+   "automated_reviewer": 15,
+   "contributor_check": 113,
+   "no_repo_standing": 4
+  },
+  "to_verification_after_dedup": 223,
+  "contributor_rescued": 92,
+  "contributor_rejected": 17,
+  "grades": {
+   "A": 47,
+   "reject": 168,
+   "B": 8
+  },
+  "reject_reasons": {
+   "licence:BSL-1.0": 1,
+   "licence:NOASSERTION": 29,
+   "region_unchanged": 55,
+   "rule_file_not_found_at_commit": 25,
+   "no_fix_commit": 13,
+   "weak_rule_link": 20,
+   "no_fix_evidence": 12,
+   "no_rule_line": 19,
+   "licence:GPL-3.0": 7,
+   "contributor_only_19_commits": 1,
+   "contributor_only_2_commits": 2,
+   "contributor_only_20_commits": 2,
+   "licence:None": 4,
+   "contributor_only_1_commits": 7,
+   "contributor_only_18_commits": 2,
+   "comment_on_rule_file_itself": 12,
+   "licence:AGPL-3.0": 1,
+   "contributor_only_0_commits": 1,
+   "licence:GPL-2.0": 3,
+   "contributor_only_13_commits": 1,
+   "contributor_only_5_commits": 1
+  }
+ },
+ "search": {
+  "initiating_rule_citing_comments": 1566,
+  "human_gate": {
+   "automated_reviewer": 1390,
+   "kept": 79,
+   "self_review": 31,
+   "contributor_check": 25,
+   "ai_generated_body": 11,
+   "no_repo_standing": 30
+  },
+  "to_verification_after_dedup": 98,
+  "contributor_rescued": 18,
+  "contributor_rejected": 7,
+  "grades": {
+   "reject": 97,
+   "B": 1
+  },
+  "reject_reasons": {
+   "licence:NOASSERTION": 56,
+   "licence:EUPL-1.2": 1,
+   "contributor_only_4_commits": 4,
+   "comment_on_rule_file_itself": 6,
+   "licence:AGPL-3.0": 6,
+   "no_fix_commit": 7,
+   "region_unchanged": 9,
+   "no_fix_evidence": 8,
+   "rule_file_not_found_at_commit": 3,
+   "no_rule_line": 6,
+   "weak_rule_link": 7,
+   "contributor_only_1_commits": 1,
+   "licence:None": 5,
+   "contributor_only_7_commits": 1,
+   "licence:GPL-3.0": 3,
+   "contributor_only_23_commits": 1
+  }
+ },
+ "adjudication": {
+  "decisions": 48,
+  "unique_urls": 48,
+  "by_batch": {
+   "search-1": {
+    "reject": 1
+   },
+   "hf-1": {
+    "reject": 19,
+    "accept": 21,
+    "uncertain": 7
+   }
+  }
+ },
+ "accepted_rows": 21,
+ "prs": {
+  "search_hits_all": 21312,
+  "hf_prs": 377,
+  "search_sampled": 3100
+ }
+}

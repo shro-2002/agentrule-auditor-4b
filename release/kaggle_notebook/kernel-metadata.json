@@ -1,0 +1,20 @@
+{
+ "id": "sonika20000002/agentrule-auditor-4b-eval",
+ "title": "AgentRule-Auditor-4B: reproduce the benchmark result",
+ "code_file": "agentrule_auditor_eval.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": false,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "keywords": [],
+ "dataset_sources": [
+  "sonika20000002/agentrule-auditor-bench"
+ ],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": [
+  "sonika20000002/agentrule-auditor-4b/transformers/lora-v1/1"
+ ]
+}

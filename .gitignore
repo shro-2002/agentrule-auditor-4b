@@ -1,0 +1,16 @@
+# Secrets never belong in this repository
+.env
+.env.*
+*.pem
+# Restricted inputs (training data, mining candidates, pilot data): not published; see docs/REPRODUCIBILITY.md
+data/
+# Model weights are distributed through Hugging Face and Kaggle, not git (GitHub 100 MB limit)
+*.safetensors
+*.tgz
+# Caches
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.tmp
+.DS_Store

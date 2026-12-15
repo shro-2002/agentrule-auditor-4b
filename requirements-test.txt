@@ -1,0 +1,2 @@
+# CPU-only checks (tests, benchmark verification, metric recomputation). The code itself uses only the standard library.
+pytest==9.1.0  # version used for the clean-clone run in docs/REPRODUCIBILITY.md

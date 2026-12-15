@@ -1,0 +1,14 @@
+{
+ "ownerSlug": "sonika20000002",
+ "modelSlug": "agentrule-auditor-4b",
+ "instanceSlug": "lora-v1",
+ "framework": "transformers",
+ "overview": "LoRA adapter (r=32) for Qwen/Qwen3.5-4B (V1, SHA-256 adac0ecc...). Licence: Apache-2.0, the base model's licence; the open-weight release is required by the Adaption-organised challenge (licensing note in NOTICE and README.md). Load with load_adapter.py, which fails if any adapter tensor is dropped. Research prototype; not an enforcement tool. Results, including the unfavourable SWE-CC check, are in README.md.",
+ "usage": "from load_adapter import RECOMMENDED_BASE_REVISION, load; model, tok = load('Qwen/Qwen3.5-4B', '.', revision=RECOMMENDED_BASE_REVISION)  # recommended base revision, not proven to be the evaluated one",
+ "licenseName": "Apache 2.0",
+ "fineTunable": false,
+ "trainingData": [],
+ "modelInstanceType": "Adapter",
+ "baseModelInstanceId": 0,
+ "externalBaseModelUrl": "https://huggingface.co/Qwen/Qwen3.5-4B"
+}

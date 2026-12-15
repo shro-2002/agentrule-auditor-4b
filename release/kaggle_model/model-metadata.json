@@ -1,0 +1,10 @@
+{
+ "ownerSlug": "sonika20000002",
+ "title": "AgentRule-Auditor-4B",
+ "slug": "agentrule-auditor-4b",
+ "subtitle": "4B auditor for AGENTS.md / CLAUDE.md rules vs code changes (LoRA on Qwen3.5-4B)",
+ "isPrivate": false,
+ "description": "Research prototype for human-assisted auditing of AI-agent instruction files (AGENTS.md, CLAUDE.md) against code changes. LoRA adapter for Qwen/Qwen3.5-4B, trained with Adaption AutoScientist. Frozen benchmark (232 items, 172 repos, AI-written reference labels, not human-validated): balanced accuracy 0.4625 vs 0.2454 for the prompted 4B (+0.217, 95% CI [+0.170, +0.274]); 8 rule rewrites (pre-registered zero-rewrite criterion failed). External SWE-CC check (off-domain mechanical style rules, AI-written checker labels): 0.510, at chance; a 10-line deterministic baseline scored 0.600 and beat the model (-0.090, p = 0.035). Licence: Apache-2.0 (base model's licence); open-weight release required by the Adaption-organised challenge; licensing note in the model card. Full model card, limitations and reproduction: see the instance overview and the project repository. Public verification: all 232 labels and predictions are published, so every headline metric can be recomputed; source excerpts of 33 items are withheld (licence unverified at the excerpted commit), so fresh inference covers 199 items (recorded-prediction reference 0.4747).",
+ "publishTime": "",
+ "provenanceSources": ""
+}

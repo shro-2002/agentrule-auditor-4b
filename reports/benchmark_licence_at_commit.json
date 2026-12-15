@@ -1,0 +1,1858 @@
+[
+ {
+  "id": "P-010f8b-c",
+  "repo": "eq-lab/eliza-for-levva-client",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-010f8b-v",
+  "repo": "eq-lab/eliza-for-levva-client",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-0f7db8-c",
+  "repo": "gabrielima7/TaipanStack",
+  "row_license": "MIT",
+  "ref": "be4d1ad90a81c38cafbb2bdcab1b2a684815f607",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-0f7db8-v",
+  "repo": "gabrielima7/TaipanStack",
+  "row_license": "MIT",
+  "ref": "be4d1ad90a81c38cafbb2bdcab1b2a684815f607",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-135ee8-c",
+  "repo": "amirmabhout/Elizaos-murdermystery",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-135ee8-v",
+  "repo": "amirmabhout/Elizaos-murdermystery",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-15f28b-c",
+  "repo": "yxtay/docker-stacks",
+  "row_license": "MIT",
+  "ref": "84ed082a178b88b838149d88a64d004b48c5f066",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-15f28b-v",
+  "repo": "yxtay/docker-stacks",
+  "row_license": "MIT",
+  "ref": "84ed082a178b88b838149d88a64d004b48c5f066",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-198550-c",
+  "repo": "KotlinMania/two-face-kotlin",
+  "row_license": "Apache-2.0",
+  "ref": "0c059b2941ade180caecf96d796c62d48cdf924c",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-198550-v",
+  "repo": "KotlinMania/two-face-kotlin",
+  "row_license": "Apache-2.0",
+  "ref": "0c059b2941ade180caecf96d796c62d48cdf924c",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-22e701-c",
+  "repo": "rygel/AIUsageTracker",
+  "row_license": "MIT",
+  "ref": "fcd6995869792d768cbac0109e3192f376901c2d",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-22e701-v",
+  "repo": "rygel/AIUsageTracker",
+  "row_license": "MIT",
+  "ref": "fcd6995869792d768cbac0109e3192f376901c2d",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-27579d-c",
+  "repo": "dilfish/dilfish.github.io",
+  "row_license": "MIT",
+  "ref": "aadd71c8e9fe18deacf873c7cd8b87a4544bff4a",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-27579d-v",
+  "repo": "dilfish/dilfish.github.io",
+  "row_license": "MIT",
+  "ref": "aadd71c8e9fe18deacf873c7cd8b87a4544bff4a",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-27cf25-c",
+  "repo": "patrob/ai-sdlc",
+  "row_license": "MIT",
+  "ref": "6e466f4ff20c81307cfb37be2500c83157916bd5",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-27cf25-v",
+  "repo": "patrob/ai-sdlc",
+  "row_license": "MIT",
+  "ref": "6e466f4ff20c81307cfb37be2500c83157916bd5",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-3712ad-c",
+  "repo": "can1357/oh-my-pi",
+  "row_license": "MIT",
+  "ref": "9dfe9850c5daa57d77700d0b57b2812cb9dcc29f",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-3712ad-v",
+  "repo": "can1357/oh-my-pi",
+  "row_license": "MIT",
+  "ref": "9dfe9850c5daa57d77700d0b57b2812cb9dcc29f",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-397dff-c",
+  "repo": "firebase/firebase-tools",
+  "row_license": "MIT",
+  "ref": "cd5493099d917cad8e1df0d262c43ab148f4b788",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-397dff-v",
+  "repo": "firebase/firebase-tools",
+  "row_license": "MIT",
+  "ref": "cd5493099d917cad8e1df0d262c43ab148f4b788",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-3f8efd-c",
+  "repo": "avi12/youtube-downloader",
+  "row_license": "Apache-2.0",
+  "ref": "e98b22b2ac2476d259602ad219153a764eac60f4",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-3f8efd-v",
+  "repo": "avi12/youtube-downloader",
+  "row_license": "Apache-2.0",
+  "ref": "e98b22b2ac2476d259602ad219153a764eac60f4",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-3f9fd5-c",
+  "repo": "demaconsulting/VHDLTest",
+  "row_license": "MIT",
+  "ref": "bde1ea6da00358bea2832e652e81490b13058c7b",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-3f9fd5-v",
+  "repo": "demaconsulting/VHDLTest",
+  "row_license": "MIT",
+  "ref": "bde1ea6da00358bea2832e652e81490b13058c7b",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-40b8b3-v",
+  "repo": "OpenCoworkAI/open-codesign",
+  "row_license": "MIT",
+  "ref": "f81241564e744db9fe7cc6c5fa857db6f1f32c55",
+  "at_commit": "Apache-2.0",
+  "current": "MIT"
+ },
+ {
+  "id": "P-433897-v",
+  "repo": "tmorin/plantuml-libs",
+  "row_license": "MIT",
+  "ref": "35811705d05f340a58a5afa185f06dad2e0db4eb",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-4e1f7f-c",
+  "repo": "brendanjerwin/simple_wiki",
+  "row_license": "MIT",
+  "ref": "cb9db7434c3c5201a78d5a9fbb9a5f629b8f8542",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-4e1f7f-v",
+  "repo": "brendanjerwin/simple_wiki",
+  "row_license": "MIT",
+  "ref": "cb9db7434c3c5201a78d5a9fbb9a5f629b8f8542",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-4fad3a-c",
+  "repo": "thedevdwarf/elizaOS",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-4fad3a-v",
+  "repo": "thedevdwarf/elizaOS",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-5586bf-c",
+  "repo": "jenkinsci/opentelemetry-plugin",
+  "row_license": "Apache-2.0",
+  "ref": "156f33b3390e8ea455c65aa529f9419f8b514e05",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-5586bf-v",
+  "repo": "jenkinsci/opentelemetry-plugin",
+  "row_license": "Apache-2.0",
+  "ref": "156f33b3390e8ea455c65aa529f9419f8b514e05",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-57faa9-c",
+  "repo": "BruceEckel/EffectPython",
+  "row_license": "MIT",
+  "ref": "dc83dc6a83dc48ed41efb6272d392a494966fbbd",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-57faa9-v",
+  "repo": "BruceEckel/EffectPython",
+  "row_license": "MIT",
+  "ref": "dc83dc6a83dc48ed41efb6272d392a494966fbbd",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-598c1b-c",
+  "repo": "bertpinoy/ClimbNamer-Karoo",
+  "row_license": "Apache-2.0",
+  "ref": "65b682062fb34f33dd7a9ae314c2426079ce6ff2",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-598c1b-v",
+  "repo": "bertpinoy/ClimbNamer-Karoo",
+  "row_license": "Apache-2.0",
+  "ref": "65b682062fb34f33dd7a9ae314c2426079ce6ff2",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-5bdb6e-c",
+  "repo": "kellylford/QuickMail",
+  "row_license": "MIT",
+  "ref": "c16291b1ac9202dddbf9489b49e19683efef0112",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-5bdb6e-v",
+  "repo": "kellylford/QuickMail",
+  "row_license": "MIT",
+  "ref": "c16291b1ac9202dddbf9489b49e19683efef0112",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-5cad52-c",
+  "repo": "mindroom-ai/mindroom",
+  "row_license": "Apache-2.0",
+  "ref": "4179c5f1ebc412f0f44753b70d747b63e28a7fa0",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-5cad52-v",
+  "repo": "mindroom-ai/mindroom",
+  "row_license": "Apache-2.0",
+  "ref": "4179c5f1ebc412f0f44753b70d747b63e28a7fa0",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-5f5d00-c",
+  "repo": "blankdotspace/nounspace-agents",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-5f5d00-v",
+  "repo": "blankdotspace/nounspace-agents",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-6144ab-c",
+  "repo": "motlin/wip",
+  "row_license": "Apache-2.0",
+  "ref": "d7847b25a910236de067f166b79491b14de4e28b",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-6144ab-v",
+  "repo": "motlin/wip",
+  "row_license": "Apache-2.0",
+  "ref": "d7847b25a910236de067f166b79491b14de4e28b",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-66e45b-c",
+  "repo": "fullsend-ai/fullsend",
+  "row_license": "Apache-2.0",
+  "ref": "2ddd85e2d8af3ae1885ca604992bcf899a3c8b61",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-66e45b-v",
+  "repo": "fullsend-ai/fullsend",
+  "row_license": "Apache-2.0",
+  "ref": "2ddd85e2d8af3ae1885ca604992bcf899a3c8b61",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-6900ca-c",
+  "repo": "KotlinMania/num-bigint-kotlin",
+  "row_license": "Apache-2.0",
+  "ref": "57987c12458c8ffbde6e6d17aa6fb489bae433d9",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-6900ca-v",
+  "repo": "KotlinMania/num-bigint-kotlin",
+  "row_license": "Apache-2.0",
+  "ref": "57987c12458c8ffbde6e6d17aa6fb489bae433d9",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-695494-c",
+  "repo": "xTFxRay/Bootcamp",
+  "row_license": "MIT",
+  "ref": "154c7b97bdfceec1b0f3eb8ae26699998049d426",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "P-695494-v",
+  "repo": "xTFxRay/Bootcamp",
+  "row_license": "MIT",
+  "ref": "154c7b97bdfceec1b0f3eb8ae26699998049d426",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "P-6ad023-c",
+  "repo": "bitrouter/bitrouter",
+  "row_license": "Apache-2.0",
+  "ref": "9ad4e01928239cfbad2db47a18cef44b38593668",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-6ad023-v",
+  "repo": "bitrouter/bitrouter",
+  "row_license": "Apache-2.0",
+  "ref": "9ad4e01928239cfbad2db47a18cef44b38593668",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-715c21-c",
+  "repo": "meziantou/Meziantou.Framework",
+  "row_license": "MIT",
+  "ref": "8aee1a4817dc2055ef79204d8b38e80bf1de05e6",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-715c21-v",
+  "repo": "meziantou/Meziantou.Framework",
+  "row_license": "MIT",
+  "ref": "8aee1a4817dc2055ef79204d8b38e80bf1de05e6",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-73fbac-c",
+  "repo": "mintjamsinc/cms0",
+  "row_license": "MIT",
+  "ref": "a8f44a0a978269a82ad65494d48a1631a3f17fbf",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-73fbac-v",
+  "repo": "mintjamsinc/cms0",
+  "row_license": "MIT",
+  "ref": "a8f44a0a978269a82ad65494d48a1631a3f17fbf",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-74ca33-c",
+  "repo": "iamashraf/ask-the-docs",
+  "row_license": "MIT",
+  "ref": "f8c5cdd3378dcce520d2b067e440967578002608",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "P-74ca33-v",
+  "repo": "iamashraf/ask-the-docs",
+  "row_license": "MIT",
+  "ref": "f8c5cdd3378dcce520d2b067e440967578002608",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "P-7d608e-c",
+  "repo": "dotnet/android",
+  "row_license": "MIT",
+  "ref": "db38d1542bda757dac68e999040fb3342f17f9e8",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-7d608e-v",
+  "repo": "dotnet/android",
+  "row_license": "MIT",
+  "ref": "db38d1542bda757dac68e999040fb3342f17f9e8",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-7ebb00-c",
+  "repo": "KotlinMania/constant-time-eq-kotlin",
+  "row_license": "Apache-2.0",
+  "ref": "66ac76a2806de768b1aa9b514619cf027b9777c9",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-7ebb00-v",
+  "repo": "KotlinMania/constant-time-eq-kotlin",
+  "row_license": "Apache-2.0",
+  "ref": "66ac76a2806de768b1aa9b514619cf027b9777c9",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-869193-c",
+  "repo": "stephane-segning/soma",
+  "row_license": "MIT",
+  "ref": "cf9ca40d7161107952e270caa2baefa5ea4c56a9",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-869193-v",
+  "repo": "stephane-segning/soma",
+  "row_license": "MIT",
+  "ref": "cf9ca40d7161107952e270caa2baefa5ea4c56a9",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-8c0241-c",
+  "repo": "civdotiq/civ.iq",
+  "row_license": "Apache-2.0",
+  "ref": "89ee4db9b1e59ae3cd4a2c178f16434c57064441",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-8c0241-v",
+  "repo": "civdotiq/civ.iq",
+  "row_license": "Apache-2.0",
+  "ref": "89ee4db9b1e59ae3cd4a2c178f16434c57064441",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-9446bd-c",
+  "repo": "jamditis/claude-skills-journalism",
+  "row_license": "MIT",
+  "ref": "63ba41c42852bd27f096cfecd32efb91a742a1df",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-9446bd-v",
+  "repo": "jamditis/claude-skills-journalism",
+  "row_license": "MIT",
+  "ref": "63ba41c42852bd27f096cfecd32efb91a742a1df",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-9af614-v",
+  "repo": "librefang/librefang",
+  "row_license": "MIT",
+  "ref": "fb9ea5b2a22155864c8f7fadf4577382cc487a31",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-9c3fb0-c",
+  "repo": "Osmantic/ODS",
+  "row_license": "Apache-2.0",
+  "ref": "69e32112c8cb52bbf168f2158f0214605d448386",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-9c3fb0-v",
+  "repo": "Osmantic/ODS",
+  "row_license": "Apache-2.0",
+  "ref": "69e32112c8cb52bbf168f2158f0214605d448386",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-9ed8b3-c",
+  "repo": "opgginc/opencode-bar",
+  "row_license": "MIT",
+  "ref": "9fc2cd21dba5ad2dc6f99d416f99cff6b4ca9d0d",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-9ed8b3-v",
+  "repo": "opgginc/opencode-bar",
+  "row_license": "MIT",
+  "ref": "9fc2cd21dba5ad2dc6f99d416f99cff6b4ca9d0d",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-a2cdf7-c",
+  "repo": "hellogreencow/clovisedge-aiagent",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-a2cdf7-v",
+  "repo": "hellogreencow/clovisedge-aiagent",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-a80a19-c",
+  "repo": "KotlinMania/test-log-kotlin",
+  "row_license": "Apache-2.0",
+  "ref": "8f5e031c37a3261b43e2fca39116e2784d2d9408",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-a80a19-v",
+  "repo": "KotlinMania/test-log-kotlin",
+  "row_license": "Apache-2.0",
+  "ref": "8f5e031c37a3261b43e2fca39116e2784d2d9408",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-ac6011-c",
+  "repo": "VictorAurelius/2026-Kite-Class-Platform",
+  "row_license": "MIT",
+  "ref": "e306cab5d833c16defb6aa1d978b0485426bbbcf",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "P-ac6011-v",
+  "repo": "VictorAurelius/2026-Kite-Class-Platform",
+  "row_license": "MIT",
+  "ref": "e306cab5d833c16defb6aa1d978b0485426bbbcf",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "P-b37c24-c",
+  "repo": "benchflow-ai/benchflow",
+  "row_license": "Apache-2.0",
+  "ref": "c363d8233eed0b03a32260e2aa1d88af55a51a50",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-b37c24-v",
+  "repo": "benchflow-ai/benchflow",
+  "row_license": "Apache-2.0",
+  "ref": "c363d8233eed0b03a32260e2aa1d88af55a51a50",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-b80ae7-c",
+  "repo": "rinz0x0cruz/jobscope",
+  "row_license": "MIT",
+  "ref": "2b610ff370c8c451b16c2412d1913eb460d532fe",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-b80ae7-v",
+  "repo": "rinz0x0cruz/jobscope",
+  "row_license": "MIT",
+  "ref": "2b610ff370c8c451b16c2412d1913eb460d532fe",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-babb25-c",
+  "repo": "boardsesh/boardsesh",
+  "row_license": "Apache-2.0",
+  "ref": "e0d1999d01e29d36c6094b0adf8385740ab21565",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-babb25-v",
+  "repo": "boardsesh/boardsesh",
+  "row_license": "Apache-2.0",
+  "ref": "e0d1999d01e29d36c6094b0adf8385740ab21565",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-bd218e-c",
+  "repo": "KotlinMania/semver-kotlin",
+  "row_license": "Apache-2.0",
+  "ref": "cfc184ddcc36eb5fd4e072f5fe2b8f58a449eec7",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-bd218e-v",
+  "repo": "KotlinMania/semver-kotlin",
+  "row_license": "Apache-2.0",
+  "ref": "cfc184ddcc36eb5fd4e072f5fe2b8f58a449eec7",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-c6fcfb-c",
+  "repo": "mucsi96/learn-language",
+  "row_license": "MIT",
+  "ref": "53d7aede2fb708c3d2475f40d6b7f3485d8134f5",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-c6fcfb-v",
+  "repo": "mucsi96/learn-language",
+  "row_license": "MIT",
+  "ref": "53d7aede2fb708c3d2475f40d6b7f3485d8134f5",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-c847f7-v",
+  "repo": "Mng-dev-ai/agentrove",
+  "row_license": "Apache-2.0",
+  "ref": "6e65d364b3a0f479b0236d17e4775d5301e34034",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-c96a7d-c",
+  "repo": "Kha-kis/arr-dashboard",
+  "row_license": "MIT",
+  "ref": "48db7f657133a9d3d2a4a2b6f3f8468976fa8d23",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-c96a7d-v",
+  "repo": "Kha-kis/arr-dashboard",
+  "row_license": "MIT",
+  "ref": "48db7f657133a9d3d2a4a2b6f3f8468976fa8d23",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-c9a8cf-c",
+  "repo": "JetBrains/mcp-steroid",
+  "row_license": "Apache-2.0",
+  "ref": "aab61bc6de2d80ec913bb64498b0968cb740b07d",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-c9a8cf-v",
+  "repo": "JetBrains/mcp-steroid",
+  "row_license": "Apache-2.0",
+  "ref": "aab61bc6de2d80ec913bb64498b0968cb740b07d",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-ce9a16-c",
+  "repo": "Leberkas-org/GaudiHTTP",
+  "row_license": "MIT",
+  "ref": "0a63b9dce780956cb7cd63ebc25b3d943fbd214e",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-ce9a16-v",
+  "repo": "Leberkas-org/GaudiHTTP",
+  "row_license": "MIT",
+  "ref": "0a63b9dce780956cb7cd63ebc25b3d943fbd214e",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-d12767-c",
+  "repo": "Army161/vellum-assistant",
+  "row_license": "MIT",
+  "ref": "7587ded93c7e69996f670645d3fc589a838aabd1",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-d12767-v",
+  "repo": "Army161/vellum-assistant",
+  "row_license": "MIT",
+  "ref": "7587ded93c7e69996f670645d3fc589a838aabd1",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-d4b33c-c",
+  "repo": "krissen/polleninformation",
+  "row_license": "Apache-2.0",
+  "ref": "851b7b1fe389b7500d0b6b6f3221f76c78b9ef2f",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-d4b33c-v",
+  "repo": "krissen/polleninformation",
+  "row_license": "Apache-2.0",
+  "ref": "851b7b1fe389b7500d0b6b6f3221f76c78b9ef2f",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-d5a0e8-c",
+  "repo": "jmlinstructor-web/profesor-turing",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-d5a0e8-v",
+  "repo": "jmlinstructor-web/profesor-turing",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-d887c3-c",
+  "repo": "dmae97/omk",
+  "row_license": "MIT",
+  "ref": "627be606789b19cc75f545a73a644255577312cf",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-d887c3-v",
+  "repo": "dmae97/omk",
+  "row_license": "MIT",
+  "ref": "627be606789b19cc75f545a73a644255577312cf",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-e1a484-c",
+  "repo": "joutvhu/mapigate",
+  "row_license": "MIT",
+  "ref": "386775e48696464d1785124f00dcc5abf09ee591",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "P-e1a484-v",
+  "repo": "joutvhu/mapigate",
+  "row_license": "MIT",
+  "ref": "386775e48696464d1785124f00dcc5abf09ee591",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "P-e2a540-c",
+  "repo": "netasservice/iftriage",
+  "row_license": "MIT",
+  "ref": "256677ad26d68651bfca02c608b704b557d813ce",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "P-e2a540-v",
+  "repo": "netasservice/iftriage",
+  "row_license": "MIT",
+  "ref": "256677ad26d68651bfca02c608b704b557d813ce",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "P-e67497-c",
+  "repo": "valinorintelligence/Gridwolf",
+  "row_license": "MIT",
+  "ref": "a22988970e993a5848ab433c062b3cdee52cce61",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-e67497-v",
+  "repo": "valinorintelligence/Gridwolf",
+  "row_license": "MIT",
+  "ref": "a22988970e993a5848ab433c062b3cdee52cce61",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-ec9191-c",
+  "repo": "srg-kostyrko/obsidian-journal",
+  "row_license": "MIT",
+  "ref": "e199c283342d7cb8b151a98a0bcb02184d8c978d",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-ec9191-v",
+  "repo": "srg-kostyrko/obsidian-journal",
+  "row_license": "MIT",
+  "ref": "e199c283342d7cb8b151a98a0bcb02184d8c978d",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-ef2fed-v",
+  "repo": "paiml/bashrs",
+  "row_license": "MIT",
+  "ref": "18e1c389d3d023e7358de983be8f471e77b2e34a",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-f369c0-c",
+  "repo": "shipilovden/AiChat",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-f369c0-v",
+  "repo": "shipilovden/AiChat",
+  "row_license": "MIT",
+  "ref": "fe678008662a9b318b49bffdfa75553a353766ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-f49078-c",
+  "repo": "olliehm/vellum-assistant",
+  "row_license": "MIT",
+  "ref": "7587ded93c7e69996f670645d3fc589a838aabd1",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-f49078-v",
+  "repo": "olliehm/vellum-assistant",
+  "row_license": "MIT",
+  "ref": "7587ded93c7e69996f670645d3fc589a838aabd1",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-f735d1-c",
+  "repo": "KotlinMania/ratatui-kotlin",
+  "row_license": "MIT",
+  "ref": "17dc0f71a8568db4aadf8f998066cdece96d225f",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-f735d1-v",
+  "repo": "KotlinMania/ratatui-kotlin",
+  "row_license": "MIT",
+  "ref": "17dc0f71a8568db4aadf8f998066cdece96d225f",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-f742db-c",
+  "repo": "linyouxue/skill-repair-benchmark",
+  "row_license": "Apache-2.0",
+  "ref": "c363d8233eed0b03a32260e2aa1d88af55a51a50",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-f742db-v",
+  "repo": "linyouxue/skill-repair-benchmark",
+  "row_license": "Apache-2.0",
+  "ref": "c363d8233eed0b03a32260e2aa1d88af55a51a50",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "P-f9ba75-c",
+  "repo": "jakejarvis/domainstack.io",
+  "row_license": "MIT",
+  "ref": "4bebc189f918db2a41f5e06d479d0426ce0f04fd",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-f9ba75-v",
+  "repo": "jakejarvis/domainstack.io",
+  "row_license": "MIT",
+  "ref": "4bebc189f918db2a41f5e06d479d0426ce0f04fd",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-fd86e5-c",
+  "repo": "c-daly/sophia",
+  "row_license": "MIT",
+  "ref": "3d4370e3bc53a28e87ba4a74c702311168793720",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "P-fd86e5-v",
+  "repo": "c-daly/sophia",
+  "row_license": "MIT",
+  "ref": "3d4370e3bc53a28e87ba4a74c702311168793720",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-003338",
+  "repo": "tinkerologie/ha-philips-airpurifier",
+  "row_license": "Apache-2.0",
+  "ref": "23b15b769413ffda0e3df818d20a653fcd7b892f",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-03c2d9",
+  "repo": "malloydata/malloyyo",
+  "row_license": "MIT",
+  "ref": "7ffaa97cbd815649f8f46670a5ca7d80015fe469",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-07147c",
+  "repo": "xiajiajun516/dsh-config-manager",
+  "row_license": "MIT",
+  "ref": "c062fce0baceaf46bf0092c3f2ac68aab7ef0619",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-09aedf",
+  "repo": "mezmo/aura",
+  "row_license": "Apache-2.0",
+  "ref": "e1c8830bba2fcc591b73abf7f22733a459a97c2c",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-0bce96",
+  "repo": "ringsaturn/tzf-rs",
+  "row_license": "MIT",
+  "ref": "79a1c72ef74f6fa84057aea6527a38fca1f248bf",
+  "at_commit": "NOASSERTION",
+  "current": "MIT"
+ },
+ {
+  "id": "R-0cef04",
+  "repo": "Joel-Mercier/wavio",
+  "row_license": "MIT",
+  "ref": "40465e4af4dc378d39bd9081877ccf94cb0b98df",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-0dd8b1",
+  "repo": "StacDev/flow",
+  "row_license": "MIT",
+  "ref": "a1ede67d68f6b132e3774880d88b66829862b896",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-1197d7",
+  "repo": "nicknisi/pi-extensions",
+  "row_license": "MIT",
+  "ref": "469b69b3eb6c73da484493b62433e9866bdfafa4",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-123126",
+  "repo": "graphsense/graphsense-dashboard",
+  "row_license": "MIT",
+  "ref": "b9ac89932ec9e13ebfd879954fdedc2ffa8e610d",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-159d24",
+  "repo": "klausj1/homeassistant-statistics",
+  "row_license": "MIT",
+  "ref": "80dc5b916f25079ef541431ed7f4796ba1d0af3f",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-1a905e",
+  "repo": "juspay/xyne-spaces",
+  "row_license": "Apache-2.0",
+  "ref": "db1ad79c1c78acf2f45c6aa199e9e525177fcf7f",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-1b2a3b",
+  "repo": "sbroenne/mcp-server-excel",
+  "row_license": "MIT",
+  "ref": "3633718f4078af982ae7b758a0351e5079dc3154",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-1b7ada",
+  "repo": "joewalnes/websocketd",
+  "row_license": "BSD-2-Clause",
+  "ref": "f39903385dff213c4ac1055af1230f27f614e1ed",
+  "at_commit": "BSD-2-Clause",
+  "current": "BSD-2-Clause"
+ },
+ {
+  "id": "R-1d223f",
+  "repo": "xixu-me/skills",
+  "row_license": "MIT",
+  "ref": "a23896f94e6f53e0f60b43f84109509f71d863e9",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-1f9e04",
+  "repo": "nichtlegacy/MediaWatch",
+  "row_license": "MIT",
+  "ref": "7e1e99875f6d758663240c807c3f10236aa9a99f",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-213a9f",
+  "repo": "zapier/sdk",
+  "row_license": "MIT",
+  "ref": "1b7a660cf013b2364356c9cd38d54da3e5b4a830",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-214266",
+  "repo": "tuya/agentic-kit",
+  "row_license": "Apache-2.0",
+  "ref": "6b3b2bfcb6d9ab36043a1439f1b3244cb5e7193f",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-2590ef",
+  "repo": "avatune/avatune",
+  "row_license": "MIT",
+  "ref": "0c1cdb0d33e3dcc2fee71fa710535b8a5b660acb",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-27f091",
+  "repo": "jmagly/aiwg",
+  "row_license": "MIT",
+  "ref": "da35969c1789e18677d5570698b3b4ec3ab550c7",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-2aa321",
+  "repo": "aydiler/md-viewer",
+  "row_license": "MIT",
+  "ref": "02d55a7fd272c0f02f370fc09abeba28f9760fb8",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-2b1e31",
+  "repo": "jdevalk/seo-graph",
+  "row_license": "MIT",
+  "ref": "ab16459ce3ff0b282d936324b9b1ede5385087a7",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-2b6aad",
+  "repo": "qawolf/cli",
+  "row_license": "Apache-2.0",
+  "ref": "b1fc890d975d77100a193da2119e4918999bde29",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-2e8111",
+  "repo": "Caho1/open-claude-ui",
+  "row_license": "MIT",
+  "ref": "f504349419118a32804ce3a7fae74593070bf945",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-2ed265",
+  "repo": "judegomila/OnCo",
+  "row_license": "MIT",
+  "ref": "ff9d1a0f5f8f8129bbc77300ef390dd218861cac",
+  "at_commit": "NOASSERTION",
+  "current": "MIT"
+ },
+ {
+  "id": "R-2f291d",
+  "repo": "paritytech/revive",
+  "row_license": "Apache-2.0",
+  "ref": "aa6f9a6eb241238eaead8f86f808dcf2446628c7",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-3185c0",
+  "repo": "metafab/otel-gui",
+  "row_license": "MIT",
+  "ref": "641bfa3c2fa0a162ce357f3bb479419ebf3fa0aa",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-393624",
+  "repo": "samanhappy/mcphub",
+  "row_license": "Apache-2.0",
+  "ref": "d8752c7ce4ec053dd9735d4b3087f5f28636d3dd",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-3b0722",
+  "repo": "NanoNative/nano",
+  "row_license": "Apache-2.0",
+  "ref": "8e3208f2db191cb0f46cc84cc2a51061876ee089",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-3c192f",
+  "repo": "xmtp/libxmtp",
+  "row_license": "MIT",
+  "ref": "cf67a9a1a05e7d3ec537b4a3a38f002d66b11fd2",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-3cea90",
+  "repo": "legalize-dev/legalize-pipeline",
+  "row_license": "MIT",
+  "ref": "5de7fc2cceb0ede28f0cdd96d1e6fb05e264eda8",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-3d5bc3",
+  "repo": "apache/spark-kubernetes-operator",
+  "row_license": "Apache-2.0",
+  "ref": "d2023062171d6f2163cdfd92343fe43a4bdeabfc",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-3e7d78",
+  "repo": "rockbenben/free-llm-intel",
+  "row_license": "MIT",
+  "ref": "bf51acf0279d9cf35fcd927a8f31de1da95dc249",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-44410e",
+  "repo": "shenh10/HuggingArch",
+  "row_license": "MIT",
+  "ref": "c6fea9a535e33d54a4fe89ad4947f2e283792626",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-496b06",
+  "repo": "metadist/synaplan",
+  "row_license": "Apache-2.0",
+  "ref": "40bb285ce488667968f0203aaa5e9bbe1a8504a5",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-4e55fb",
+  "repo": "vchelaru/FlatRedBall",
+  "row_license": "MIT",
+  "ref": "dba9fe9a2bc51ae219732a365d817990779596d0",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-505964",
+  "repo": "marc-shade/Ollama-Workbench",
+  "row_license": "MIT",
+  "ref": "acc7ff1b364a6b9d9d5587c461c9c13a2c6e9246",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-54260b",
+  "repo": "swaruplab/operon",
+  "row_license": "MIT",
+  "ref": "1bf9a4168087f4e3dcc29ca751a62a7c689f05b9",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-577c5a",
+  "repo": "IcelandicIcecream/aphex",
+  "row_license": "MIT",
+  "ref": "91aa86bff59421a135913d47e82e22430d9c663f",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-5b9745",
+  "repo": "cabinpkg/cabin",
+  "row_license": "Apache-2.0",
+  "ref": "dab87bb3fe2ab47b8bcf6aefda400a29547aa2c9",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-5e4c8f",
+  "repo": "superserve-ai/superserve",
+  "row_license": "Apache-2.0",
+  "ref": "3102b6e0d7811036ac0698832caa1d29438ddece",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-6000f3",
+  "repo": "BrainLesion/BraTS",
+  "row_license": "Apache-2.0",
+  "ref": "063deeb8752e068b3f257baf93e75484c5d2dbcf",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-6060f8",
+  "repo": "mlflow/mlflow",
+  "row_license": "Apache-2.0",
+  "ref": "7101070e149e87793cbce3f067d2870c11bfd7bf",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-641ab9",
+  "repo": "localstack-dotnet/dotnet-aspire-for-localstack",
+  "row_license": "MIT",
+  "ref": "cbbe1796a7a00c3d9fecc3b091031c59f8213016",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-649a0d",
+  "repo": "microsoft/agent365-skills",
+  "row_license": "MIT",
+  "ref": "a00f287e9e44acf29a3c7a58d80198bc728cfb33",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-65633d",
+  "repo": "samuelloranger/labby",
+  "row_license": "MIT",
+  "ref": "8d7513c569be9b2be9bc115fd665253dfd4b27d9",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-65708a",
+  "repo": "niklas-heer/tdx",
+  "row_license": "MIT",
+  "ref": "35b30491eba408a31b744ceb7f9ac72db113ffcb",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-685df1",
+  "repo": "egraphs-good/egglog",
+  "row_license": "MIT",
+  "ref": "381bf83c83a303a50a307ae782137a7bed5973e6",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-6aa2a9",
+  "repo": "openshift/cluster-kube-apiserver-operator",
+  "row_license": "Apache-2.0",
+  "ref": "d205f1da3374a2d909c27a558a7cf795126b47c7",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-6b8a4e",
+  "repo": "mvanhorn/printing-press-library",
+  "row_license": "Apache-2.0",
+  "ref": "651409ec9bd3be627f4ebf35584bf98bc2136202",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-6c8b7e",
+  "repo": "zepdb/zeppelin",
+  "row_license": "Apache-2.0",
+  "ref": "e04b7d03565edca9548051912a4c5d9938d68d59",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-6f27e7",
+  "repo": "alibaba/fastjson2",
+  "row_license": "Apache-2.0",
+  "ref": "7c4609f6028782ec027544257d5e596c819e520d",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-6f73bb",
+  "repo": "kaganin/iwrzwr-visual-archive",
+  "row_license": "MIT",
+  "ref": "f81f64cc44162d9ae84334a9f24485be50c79c56",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-75e67c",
+  "repo": "modery/PowerDocu",
+  "row_license": "MIT",
+  "ref": "2a4255055a4a5e86992911edc758810bcb0494ce",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-76f75c",
+  "repo": "umputun/cc-thingz",
+  "row_license": "MIT",
+  "ref": "d18d8f8e8628c5b74a242a14e04633d43c3c7bb9",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-7ecff1",
+  "repo": "songshuquant/ssquant",
+  "row_license": "MIT",
+  "ref": "100d07d57b88787332df57079645b1e021786197",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-827031",
+  "repo": "TOKTOKHAN-DEV/agent-company",
+  "row_license": "MIT",
+  "ref": "18e868020e36c9f4e858c39eea51016d92344e32",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-82ea05",
+  "repo": "TornLux/UnrealBridge",
+  "row_license": "MIT",
+  "ref": "0018e721064bfcdd9840eb389278d614821f32ec",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-85cb8c",
+  "repo": "thomhurst/BDTest",
+  "row_license": "Apache-2.0",
+  "ref": "6df9ee800ca13bbfd99a025a22a20771c19336af",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-860b80",
+  "repo": "HamzaHassanain/polyman",
+  "row_license": "MIT",
+  "ref": "e80ed6e75cbe0b78766550e9f89319d4b7f46244",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-88ba40",
+  "repo": "PaloAltoNetworks/docusaurus-openapi-docs",
+  "row_license": "MIT",
+  "ref": "ca68b0a37101e8d0a1c7910009a6c4c2b222a18a",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-896fbc",
+  "repo": "WoJiSama/skill-based-architecture",
+  "row_license": "MIT",
+  "ref": "d2f81438761191a6388aeb45af088f0d32e7396c",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-8dfa5a",
+  "repo": "beep-effect/beep-effect",
+  "row_license": "Apache-2.0",
+  "ref": "5a92e666abcec077e0e6e6cc3fea3dbf3ef55911",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-8f3965",
+  "repo": "jinja2cpp/Jinja2Cpp",
+  "row_license": "MPL-2.0",
+  "ref": "e6bdaf6a8b1f5c52052488aa51700a546a8fd3d9",
+  "at_commit": "MPL-2.0",
+  "current": "MPL-2.0"
+ },
+ {
+  "id": "R-908b85",
+  "repo": "deerwork-ai/deer-workflow",
+  "row_license": "MIT",
+  "ref": "cd41723a591b6e6d6781797573e8e90c79859254",
+  "at_commit": "ERR:gh: Not Found (HTTP 404)",
+  "current": "MIT"
+ },
+ {
+  "id": "R-92af8e",
+  "repo": "changkun/wallfacer",
+  "row_license": "MIT",
+  "ref": "d65828f52c83ad89db8efe2626e43ca199d3d12c",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-94e556",
+  "repo": "tw93/Kaku",
+  "row_license": "MIT",
+  "ref": "95844b2ab01bfcdbd3ded94e549627d07927fb62",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-95000c",
+  "repo": "AgriciDaniel/claude-seo",
+  "row_license": "MIT",
+  "ref": "734998e5fdbb16cd96dbaafe2da24eee6fb0d291",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-9b791d",
+  "repo": "danmartuszewski/hop",
+  "row_license": "MIT",
+  "ref": "efcd620e630f84734166110f69b4777199fd5215",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-9c3c6e",
+  "repo": "tjdrhs90/flutter-flame-harness",
+  "row_license": "MIT",
+  "ref": "2cabd7f1afe58e5497444658ec1ee69ee783b01a",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-9da234",
+  "repo": "j3soon/arxiv-utils",
+  "row_license": "MIT",
+  "ref": "3e57237bc510494ecc7e62a592dc29f4c338f019",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-9e405e",
+  "repo": "bbartling/open-fdd",
+  "row_license": "MIT",
+  "ref": "282314c65ac0327ebae0e5c0f886413aaed7b8f6",
+  "at_commit": "NOASSERTION",
+  "current": "MIT"
+ },
+ {
+  "id": "R-a4556a",
+  "repo": "redis/go-redis",
+  "row_license": "BSD-2-Clause",
+  "ref": "16a7904db0975f2ddef7cedf77d58b3740fe615e",
+  "at_commit": "BSD-2-Clause",
+  "current": "BSD-2-Clause"
+ },
+ {
+  "id": "R-a5a3c2",
+  "repo": "go-gui-org/go-gui",
+  "row_license": "MIT",
+  "ref": "3d9ed4ba1617c3548b4e397b1fa96b247efc61c6",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-acb55e",
+  "repo": "orneryd/uiGrid",
+  "row_license": "MIT",
+  "ref": "fb0b2658252a61004ab024e02c538035adead0ee",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-acd3a8",
+  "repo": "heygen-com/hyperframes-launches",
+  "row_license": "Apache-2.0",
+  "ref": "e7e2cb9461f52c032d058879b0b82148f06e02bb",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-adab06",
+  "repo": "uxlfoundation/oneDAL",
+  "row_license": "Apache-2.0",
+  "ref": "b791e6911766177df31cd0ab06465c2fef4ad274",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-adddfb",
+  "repo": "Klaster1/timer-5",
+  "row_license": "MIT",
+  "ref": "d13113224875be6da3d94a22faf7e327dbe3be56",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-b09269",
+  "repo": "TanStack/ai",
+  "row_license": "MIT",
+  "ref": "382cb808f3bc51fe6dd44c84cb327549569b67ac",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-b0d425",
+  "repo": "NaverPayDev/pie",
+  "row_license": "MIT",
+  "ref": "66ebf7b209255beea9d9423b6200961542ead5c6",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-b617f8",
+  "repo": "jhd3197/Faro",
+  "row_license": "MIT",
+  "ref": "cb6bac0283194becd1741515fc118794d36d345e",
+  "at_commit": "NOASSERTION",
+  "current": "MIT"
+ },
+ {
+  "id": "R-b90358",
+  "repo": "RichardKnop/minisql",
+  "row_license": "Apache-2.0",
+  "ref": "717762e18e18ea08bf8268a5cc0b9a806cb6bc7f",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-bf2143",
+  "repo": "dapr/python-sdk",
+  "row_license": "Apache-2.0",
+  "ref": "bbbc246f5a211a701847004cadd33caa578dfe10",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-c00235",
+  "repo": "cobra91/better-ccusage",
+  "row_license": "MIT",
+  "ref": "ee7ef2451c2e3df775495c78494b8a6ef852a409",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-c0378d",
+  "repo": "apache/casbin-gateway",
+  "row_license": "Apache-2.0",
+  "ref": "02caaaf1d823839fa8e6fa83f0377b764220bb93",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-c48a1c",
+  "repo": "sbhooley/ainativelang",
+  "row_license": "Apache-2.0",
+  "ref": "5ce85fea244a1021fbc7cbeae29e717a91883564",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-c4f135",
+  "repo": "vmDeshpande/ai-agent-automation",
+  "row_license": "Apache-2.0",
+  "ref": "4df90a365e00f1433d13b8d2ada890c79240628b",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-c80cf8",
+  "repo": "elfshaker/elfshaker",
+  "row_license": "Apache-2.0",
+  "ref": "b3bf127be6eca59f9f645c414195ce2b3bd5e748",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-c867a7",
+  "repo": "0xMiden/compiler",
+  "row_license": "MIT",
+  "ref": "5b2c4d17577a3986536cff8fb4c96071d00dd78e",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-ca9f2c",
+  "repo": "MervinPraison/PraisonAI",
+  "row_license": "MIT",
+  "ref": "328abe8cfee649d4f87fcac263ec6c359988d1fb",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-ccd58c",
+  "repo": "google/elephant-goldfish-model",
+  "row_license": "Apache-2.0",
+  "ref": "51cfc424b91c483d39e65984124cd782ab998e3c",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-d081f0",
+  "repo": "dropwizard-jobs/dropwizard-jobs",
+  "row_license": "Apache-2.0",
+  "ref": "49034212bf26355b96cf3c129905f29299914553",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-d295f0",
+  "repo": "CliMA/ClimaAtmos.jl",
+  "row_license": "Apache-2.0",
+  "ref": "2bb5d9bb0c997c51370fb053adf7eaa0bbc34e41",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-d692a9",
+  "repo": "QuantClimate/GPJax",
+  "row_license": "MIT",
+  "ref": "f95522d1465fdb77bc183754268f52e6b9897057",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-d78d93",
+  "repo": "DotNet-MoYu/SimpleAdmin",
+  "row_license": "Apache-2.0",
+  "ref": "2905eb569e20505995926afad8cbf96f943e6a68",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-daa6cf",
+  "repo": "bluesky-social/jetstream",
+  "row_license": "Apache-2.0",
+  "ref": "4a40fe5151f89b8a2243016cef9a2514677fb10d",
+  "at_commit": "NOASSERTION",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-dc867d",
+  "repo": "sjmf/kvm-serial",
+  "row_license": "MIT",
+  "ref": "1463e020558ca93843ce35ad03274a4699145b8d",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-de6671",
+  "repo": "grafana/grafana-app-sdk",
+  "row_license": "Apache-2.0",
+  "ref": "d14a5e832ba5e9f837bca21137f1e1b20e17da12",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-dec3a5",
+  "repo": "timweiland/Latte.jl",
+  "row_license": "MIT",
+  "ref": "b421f36e1b286f9051a5810f0e093e57bef089ba",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-e3db0c",
+  "repo": "yee94/yuri",
+  "row_license": "MIT",
+  "ref": "e5e3e90078e68977043186e26c75db382e8089a5",
+  "at_commit": "MIT",
+  "current": "NOASSERTION"
+ },
+ {
+  "id": "R-ed3032",
+  "repo": "COSS-India/VoicEra",
+  "row_license": "Apache-2.0",
+  "ref": "58b23a4a9e9d6d3367640dcb2a2015ba3ca5b71f",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-ee218f",
+  "repo": "fundamental-research-labs/mog",
+  "row_license": "Apache-2.0",
+  "ref": "c8dd394806b8242f1cad0e3b27f5d58ee7c276cb",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-f08313",
+  "repo": "marcoemrich/agentic_coding_lab",
+  "row_license": "MIT",
+  "ref": "0b5fa322aa0ed687b796b7831de30818412b1cef",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-f170b9",
+  "repo": "cartesiancs/vessel",
+  "row_license": "Apache-2.0",
+  "ref": "9406d6c19504c1abbc7ac18a3673f9128e5fb614",
+  "at_commit": "Apache-2.0",
+  "current": "Apache-2.0"
+ },
+ {
+  "id": "R-f25213",
+  "repo": "BrOrlandi/whatsapp-mcp-local",
+  "row_license": "MIT",
+  "ref": "5ba014b927bf04fdf8706304e0c7b2c958b07e84",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-f31345",
+  "repo": "yelog/antdv-next-admin",
+  "row_license": "MIT",
+  "ref": "949bae17c09be29972125d0f463d274162f282d5",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-f4888e",
+  "repo": "agent-sh/agentsys",
+  "row_license": "MIT",
+  "ref": "d9ba6744878dca6a1f5035e8ccf80fdffdfb248b",
+  "at_commit": "MIT",
+  "current": "MIT"
+ },
+ {
+  "id": "R-f93d53",
+  "repo": "gogpu/gg",
+  "row_license": "MIT",
+  "ref": "416e91b54896dabe09c68f300adb12f563e29105",
+  "at_commit": "MIT",
+  "current": "MIT"
+ }
+]

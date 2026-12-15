@@ -1,0 +1,37 @@
+{
+ "method": "AI-judged (Claude) by comparing the tuned model's evidence sentence with the reviewer comment; single rater",
+ "items": {
+  "HE-2087196025": {
+   "evidence": "wrong",
+   "note": "cites a logger.debug line; the violation is the missing licence header"
+  },
+  "HE-820018686": {
+   "evidence": "wrong",
+   "note": "describes a struct refactor; the violation is a // comment"
+  },
+  "HE-1023402224": {
+   "evidence": "wrong",
+   "note": "cites a short declaration line; the violation is lines over 90 chars"
+  },
+  "HE-2356174212": {
+   "evidence": "right",
+   "note": "cites a mid-function declaration, which is the violation"
+  },
+  "HE-1554326593": {
+   "evidence": "wrong",
+   "note": "cites an exit: label; the violation is a missing blank line after declarations"
+  },
+  "HE-1669473801": {
+   "evidence": "wrong",
+   "note": "cites brace placement; the violation is a declaration not at top of scope"
+  },
+  "HE-1985665449": {
+   "evidence": "wrong",
+   "note": "cites an if condition; the violation is a declaration placement"
+  },
+  "HE-2283425067": {
+   "evidence": "right",
+   "note": "cites toBeInTheDocument with a throwing query, which is the violation"
+  }
+ }
+}

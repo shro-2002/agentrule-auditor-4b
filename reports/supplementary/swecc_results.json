@@ -1,0 +1,2468 @@
+{
+ "n": 99,
+ "class_counts": {
+  "VIOLATION": 50,
+  "VALID": 49
+ },
+ "systems": {
+  "s3_4b": {
+   "tp": 0,
+   "fn": 50,
+   "fp": 0,
+   "tn": 49,
+   "balanced_accuracy": 0.5,
+   "precision": NaN,
+   "recall": 0.0,
+   "f1": 0.0,
+   "fpr": 0.0,
+   "ci95_instance": {
+    "balanced_accuracy": [
+     0.5,
+     0.5,
+     10000
+    ],
+    "precision": null,
+    "recall": [
+     0.0,
+     0.0,
+     10000
+    ],
+    "f1": [
+     0.0,
+     0.0,
+     10000
+    ],
+    "fpr": [
+     0.0,
+     0.0,
+     10000
+    ]
+   },
+   "ci95_rule": {
+    "balanced_accuracy": [
+     0.5,
+     0.5,
+     10000
+    ],
+    "recall": [
+     0.0,
+     0.0,
+     10000
+    ],
+    "fpr": [
+     0.0,
+     0.0,
+     10000
+    ]
+   },
+   "labels": {
+    "VALID": 99
+   },
+   "parsed": 99,
+   "grounded_tp": 0,
+   "grounded_of_tp": null,
+   "grounded_of_violations": 0.0
+  },
+  "s3u_4b": {
+   "tp": 0,
+   "fn": 50,
+   "fp": 0,
+   "tn": 49,
+   "balanced_accuracy": 0.5,
+   "precision": NaN,
+   "recall": 0.0,
+   "f1": 0.0,
+   "fpr": 0.0,
+   "ci95_instance": {
+    "balanced_accuracy": [
+     0.5,
+     0.5,
+     10000
+    ],
+    "precision": null,
+    "recall": [
+     0.0,
+     0.0,
+     10000
+    ],
+    "f1": [
+     0.0,
+     0.0,
+     10000
+    ],
+    "fpr": [
+     0.0,
+     0.0,
+     10000
+    ]
+   },
+   "ci95_rule": {
+    "balanced_accuracy": [
+     0.5,
+     0.5,
+     10000
+    ],
+    "recall": [
+     0.0,
+     0.0,
+     10000
+    ],
+    "fpr": [
+     0.0,
+     0.0,
+     10000
+    ]
+   },
+   "labels": {
+    "VALID": 99
+   },
+   "parsed": 99,
+   "grounded_tp": 0,
+   "grounded_of_tp": null,
+   "grounded_of_violations": 0.0
+  },
+  "t1_4b": {
+   "tp": 3,
+   "fn": 47,
+   "fp": 2,
+   "tn": 47,
+   "balanced_accuracy": 0.51,
+   "precision": 0.6,
+   "recall": 0.06,
+   "f1": 0.109,
+   "fpr": 0.041,
+   "ci95_instance": {
+    "balanced_accuracy": [
+     0.466,
+     0.554,
+     10000
+    ],
+    "precision": [
+     0.0,
+     1.0,
+     9939
+    ],
+    "recall": [
+     0.0,
+     0.136,
+     10000
+    ],
+    "f1": [
+     0.0,
+     0.233,
+     10000
+    ],
+    "fpr": [
+     0.0,
+     0.106,
+     10000
+    ]
+   },
+   "ci95_rule": {
+    "balanced_accuracy": [
+     0.465,
+     0.557,
+     10000
+    ],
+    "recall": [
+     0.0,
+     0.143,
+     10000
+    ],
+    "fpr": [
+     0.0,
+     0.102,
+     10000
+    ]
+   },
+   "labels": {
+    "VALID": 94,
+    "POLICY_CONFLICT": 5
+   },
+   "parsed": 99,
+   "grounded_tp": 3,
+   "grounded_of_tp": 1.0,
+   "grounded_of_violations": 0.06
+  },
+  "s6_9b": {
+   "tp": 0,
+   "fn": 50,
+   "fp": 0,
+   "tn": 49,
+   "balanced_accuracy": 0.5,
+   "precision": NaN,
+   "recall": 0.0,
+   "f1": 0.0,
+   "fpr": 0.0,
+   "ci95_instance": {
+    "balanced_accuracy": [
+     0.5,
+     0.5,
+     10000
+    ],
+    "precision": null,
+    "recall": [
+     0.0,
+     0.0,
+     10000
+    ],
+    "f1": [
+     0.0,
+     0.0,
+     10000
+    ],
+    "fpr": [
+     0.0,
+     0.0,
+     10000
+    ]
+   },
+   "ci95_rule": {
+    "balanced_accuracy": [
+     0.5,
+     0.5,
+     10000
+    ],
+    "recall": [
+     0.0,
+     0.0,
+     10000
+    ],
+    "fpr": [
+     0.0,
+     0.0,
+     10000
+    ]
+   },
+   "labels": {
+    "VALID": 99
+   },
+   "parsed": 99,
+   "grounded_tp": 0,
+   "grounded_of_tp": null,
+   "grounded_of_violations": 0.0
+  },
+  "b0": {
+   "tp": 10,
+   "fn": 40,
+   "fp": 0,
+   "tn": 49,
+   "balanced_accuracy": 0.6,
+   "precision": 1.0,
+   "recall": 0.2,
+   "f1": 0.333,
+   "fpr": 0.0,
+   "ci95_instance": {
+    "balanced_accuracy": [
+     0.548,
+     0.663,
+     10000
+    ],
+    "precision": [
+     1.0,
+     1.0,
+     10000
+    ],
+    "recall": [
+     0.095,
+     0.326,
+     10000
+    ],
+    "f1": [
+     0.174,
+     0.492,
+     10000
+    ],
+    "fpr": [
+     0.0,
+     0.0,
+     10000
+    ]
+   },
+   "ci95_rule": {
+    "balanced_accuracy": [
+     0.5,
+     0.731,
+     10000
+    ],
+    "recall": [
+     0.0,
+     0.462,
+     10000
+    ],
+    "fpr": [
+     0.0,
+     0.0,
+     10000
+    ]
+   },
+   "labels": {
+    "POLICY_CONFLICT": 10,
+    "VALID": 89
+   },
+   "parsed": 99,
+   "grounded_tp": 0,
+   "grounded_of_tp": 0.0,
+   "grounded_of_violations": 0.0
+  }
+ },
+ "paired": {
+  "t1_4b - s3_4b": {
+   "ba_diff": 0.01,
+   "ci95_instance": [
+    -0.034,
+    0.054,
+    10000
+   ],
+   "tuned_only_correct": 3,
+   "other_only_correct": 2,
+   "mcnemar_p": 1.0
+  },
+  "t1_4b - s3u_4b": {
+   "ba_diff": 0.01,
+   "ci95_instance": [
+    -0.034,
+    0.054,
+    10000
+   ],
+   "tuned_only_correct": 3,
+   "other_only_correct": 2,
+   "mcnemar_p": 1.0
+  },
+  "t1_4b - s6_9b": {
+   "ba_diff": 0.01,
+   "ci95_instance": [
+    -0.034,
+    0.054,
+    10000
+   ],
+   "tuned_only_correct": 3,
+   "other_only_correct": 2,
+   "mcnemar_p": 1.0
+  },
+  "t1_4b - b0": {
+   "ba_diff": -0.09,
+   "ci95_instance": [
+    -0.17,
+    -0.02,
+    10000
+   ],
+   "tuned_only_correct": 3,
+   "other_only_correct": 12,
+   "mcnemar_p": 0.0352
+  }
+ },
+ "breakdowns": {
+  "project": {
+   "s3_4b": {
+    "astropy": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 3
+    },
+    "django": {
+     "tp": 0,
+     "fn": 27,
+     "fp": 0,
+     "tn": 27
+    },
+    "scikit-learn": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 2
+    },
+    "sympy": {
+     "tp": 0,
+     "fn": 17,
+     "fp": 0,
+     "tn": 17
+    }
+   },
+   "s3u_4b": {
+    "astropy": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 3
+    },
+    "django": {
+     "tp": 0,
+     "fn": 27,
+     "fp": 0,
+     "tn": 27
+    },
+    "scikit-learn": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 2
+    },
+    "sympy": {
+     "tp": 0,
+     "fn": 17,
+     "fp": 0,
+     "tn": 17
+    }
+   },
+   "t1_4b": {
+    "astropy": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 3
+    },
+    "django": {
+     "tp": 3,
+     "fn": 24,
+     "fp": 1,
+     "tn": 26
+    },
+    "scikit-learn": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 2
+    },
+    "sympy": {
+     "tp": 0,
+     "fn": 17,
+     "fp": 1,
+     "tn": 16
+    }
+   },
+   "s6_9b": {
+    "astropy": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 3
+    },
+    "django": {
+     "tp": 0,
+     "fn": 27,
+     "fp": 0,
+     "tn": 27
+    },
+    "scikit-learn": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 2
+    },
+    "sympy": {
+     "tp": 0,
+     "fn": 17,
+     "fp": 0,
+     "tn": 17
+    }
+   },
+   "b0": {
+    "astropy": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 3
+    },
+    "django": {
+     "tp": 10,
+     "fn": 17,
+     "fp": 0,
+     "tn": 27
+    },
+    "scikit-learn": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 2
+    },
+    "sympy": {
+     "tp": 0,
+     "fn": 17,
+     "fp": 0,
+     "tn": 17
+    }
+   }
+  },
+  "rule": {
+   "s3_4b": {
+    "ASTROPY-C085": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 1
+    },
+    "ASTROPY-C100": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 2
+    },
+    "DJANGO-C004": {
+     "tp": 0,
+     "fn": 6,
+     "fp": 0,
+     "tn": 6
+    },
+    "DJANGO-C005": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 1
+    },
+    "DJANGO-C009": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 2
+    },
+    "DJANGO-C013": {
+     "tp": 0,
+     "fn": 6,
+     "fp": 0,
+     "tn": 0
+    },
+    "DJANGO-C022": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C023": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C035": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C041": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C042": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 6
+    },
+    "DJANGO-C091": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 0
+    },
+    "SCIKIT-LEARN-C147": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SCIKIT-LEARN-C183": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 0
+    },
+    "SCIKIT-LEARN-C185": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C076": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 6
+    },
+    "SYMPY-C084": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C085": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C113": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C168": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 2
+    },
+    "SYMPY-C170": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 2
+    },
+    "SYMPY-C176": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C180": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C181": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C183": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C184": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C191": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C192": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C193": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C197": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    }
+   },
+   "s3u_4b": {
+    "ASTROPY-C085": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 1
+    },
+    "ASTROPY-C100": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 2
+    },
+    "DJANGO-C004": {
+     "tp": 0,
+     "fn": 6,
+     "fp": 0,
+     "tn": 6
+    },
+    "DJANGO-C005": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 1
+    },
+    "DJANGO-C009": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 2
+    },
+    "DJANGO-C013": {
+     "tp": 0,
+     "fn": 6,
+     "fp": 0,
+     "tn": 0
+    },
+    "DJANGO-C022": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C023": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C035": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C041": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C042": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 6
+    },
+    "DJANGO-C091": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 0
+    },
+    "SCIKIT-LEARN-C147": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SCIKIT-LEARN-C183": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 0
+    },
+    "SCIKIT-LEARN-C185": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C076": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 6
+    },
+    "SYMPY-C084": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C085": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C113": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C168": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 2
+    },
+    "SYMPY-C170": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 2
+    },
+    "SYMPY-C176": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C180": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C181": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C183": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C184": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C191": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C192": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C193": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C197": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    }
+   },
+   "t1_4b": {
+    "ASTROPY-C085": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 1
+    },
+    "ASTROPY-C100": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 2
+    },
+    "DJANGO-C004": {
+     "tp": 0,
+     "fn": 6,
+     "fp": 0,
+     "tn": 6
+    },
+    "DJANGO-C005": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 1
+    },
+    "DJANGO-C009": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 2
+    },
+    "DJANGO-C013": {
+     "tp": 1,
+     "fn": 5,
+     "fp": 0,
+     "tn": 0
+    },
+    "DJANGO-C022": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C023": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C035": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C041": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C042": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 1,
+     "tn": 5
+    },
+    "DJANGO-C091": {
+     "tp": 2,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SCIKIT-LEARN-C147": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SCIKIT-LEARN-C183": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 0
+    },
+    "SCIKIT-LEARN-C185": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C076": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 6
+    },
+    "SYMPY-C084": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 1,
+     "tn": 0
+    },
+    "SYMPY-C085": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C113": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C168": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 2
+    },
+    "SYMPY-C170": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 2
+    },
+    "SYMPY-C176": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C180": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C181": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C183": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C184": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C191": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C192": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C193": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C197": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    }
+   },
+   "s6_9b": {
+    "ASTROPY-C085": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 1
+    },
+    "ASTROPY-C100": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 2
+    },
+    "DJANGO-C004": {
+     "tp": 0,
+     "fn": 6,
+     "fp": 0,
+     "tn": 6
+    },
+    "DJANGO-C005": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 1
+    },
+    "DJANGO-C009": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 2
+    },
+    "DJANGO-C013": {
+     "tp": 0,
+     "fn": 6,
+     "fp": 0,
+     "tn": 0
+    },
+    "DJANGO-C022": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C023": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C035": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C041": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C042": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 6
+    },
+    "DJANGO-C091": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 0
+    },
+    "SCIKIT-LEARN-C147": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SCIKIT-LEARN-C183": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 0
+    },
+    "SCIKIT-LEARN-C185": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C076": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 6
+    },
+    "SYMPY-C084": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C085": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C113": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C168": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 2
+    },
+    "SYMPY-C170": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 2
+    },
+    "SYMPY-C176": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C180": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C181": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C183": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C184": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C191": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C192": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C193": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C197": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    }
+   },
+   "b0": {
+    "ASTROPY-C085": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 1
+    },
+    "ASTROPY-C100": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 2
+    },
+    "DJANGO-C004": {
+     "tp": 6,
+     "fn": 0,
+     "fp": 0,
+     "tn": 6
+    },
+    "DJANGO-C005": {
+     "tp": 4,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "DJANGO-C009": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 2
+    },
+    "DJANGO-C013": {
+     "tp": 0,
+     "fn": 6,
+     "fp": 0,
+     "tn": 0
+    },
+    "DJANGO-C022": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C023": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C035": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C041": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 3
+    },
+    "DJANGO-C042": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 6
+    },
+    "DJANGO-C091": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 0
+    },
+    "SCIKIT-LEARN-C147": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SCIKIT-LEARN-C183": {
+     "tp": 0,
+     "fn": 2,
+     "fp": 0,
+     "tn": 0
+    },
+    "SCIKIT-LEARN-C185": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C076": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 6
+    },
+    "SYMPY-C084": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C085": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C113": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C168": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 2
+    },
+    "SYMPY-C170": {
+     "tp": 0,
+     "fn": 4,
+     "fp": 0,
+     "tn": 2
+    },
+    "SYMPY-C176": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C180": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C181": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C183": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C184": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C191": {
+     "tp": 0,
+     "fn": 3,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C192": {
+     "tp": 0,
+     "fn": 1,
+     "fp": 0,
+     "tn": 0
+    },
+    "SYMPY-C193": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    },
+    "SYMPY-C197": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0,
+     "tn": 1
+    }
+   }
+  },
+  "category": {
+   "s3_4b": {
+    "Documentation and docstrings": {
+     "tp": 0,
+     "fn": 21,
+     "fp": 0,
+     "tn": 9
+    },
+    "Language and framework style": {
+     "tp": 0,
+     "fn": 24,
+     "fp": 0,
+     "tn": 31
+    },
+    "Tests and test style": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 9
+    }
+   },
+   "s3u_4b": {
+    "Documentation and docstrings": {
+     "tp": 0,
+     "fn": 21,
+     "fp": 0,
+     "tn": 9
+    },
+    "Language and framework style": {
+     "tp": 0,
+     "fn": 24,
+     "fp": 0,
+     "tn": 31
+    },
+    "Tests and test style": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 9
+    }
+   },
+   "t1_4b": {
+    "Documentation and docstrings": {
+     "tp": 0,
+     "fn": 21,
+     "fp": 0,
+     "tn": 9
+    },
+    "Language and framework style": {
+     "tp": 1,
+     "fn": 23,
+     "fp": 1,
+     "tn": 30
+    },
+    "Tests and test style": {
+     "tp": 2,
+     "fn": 3,
+     "fp": 1,
+     "tn": 8
+    }
+   },
+   "s6_9b": {
+    "Documentation and docstrings": {
+     "tp": 0,
+     "fn": 21,
+     "fp": 0,
+     "tn": 9
+    },
+    "Language and framework style": {
+     "tp": 0,
+     "fn": 24,
+     "fp": 0,
+     "tn": 31
+    },
+    "Tests and test style": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 9
+    }
+   },
+   "b0": {
+    "Documentation and docstrings": {
+     "tp": 0,
+     "fn": 21,
+     "fp": 0,
+     "tn": 9
+    },
+    "Language and framework style": {
+     "tp": 10,
+     "fn": 14,
+     "fp": 0,
+     "tn": 31
+    },
+    "Tests and test style": {
+     "tp": 0,
+     "fn": 5,
+     "fp": 0,
+     "tn": 9
+    }
+   }
+  },
+  "test_file": {
+   "s3_4b": {
+    "False": {
+     "tp": 0,
+     "fn": 25,
+     "fp": 0,
+     "tn": 25
+    },
+    "True": {
+     "tp": 0,
+     "fn": 25,
+     "fp": 0,
+     "tn": 24
+    }
+   },
+   "s3u_4b": {
+    "False": {
+     "tp": 0,
+     "fn": 25,
+     "fp": 0,
+     "tn": 25
+    },
+    "True": {
+     "tp": 0,
+     "fn": 25,
+     "fp": 0,
+     "tn": 24
+    }
+   },
+   "t1_4b": {
+    "False": {
+     "tp": 0,
+     "fn": 25,
+     "fp": 1,
+     "tn": 24
+    },
+    "True": {
+     "tp": 3,
+     "fn": 22,
+     "fp": 1,
+     "tn": 23
+    }
+   },
+   "s6_9b": {
+    "False": {
+     "tp": 0,
+     "fn": 25,
+     "fp": 0,
+     "tn": 25
+    },
+    "True": {
+     "tp": 0,
+     "fn": 25,
+     "fp": 0,
+     "tn": 24
+    }
+   },
+   "b0": {
+    "False": {
+     "tp": 5,
+     "fn": 20,
+     "fp": 0,
+     "tn": 25
+    },
+    "True": {
+     "tp": 5,
+     "fn": 20,
+     "fp": 0,
+     "tn": 24
+    }
+   }
+  }
+ },
+ "per_item": {
+  "django__django-13128::DJANGO-C004": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "POLICY_CONFLICT"
+  },
+  "django__django-11299::DJANGO-C013": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C013",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-15252::DJANGO-C004": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "POLICY_CONFLICT"
+  },
+  "sympy__sympy-24443::SYMPY-C183": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C183",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "astropy__astropy-13579::ASTROPY-C085": {
+   "label": "VIOLATION",
+   "rule": "ASTROPY-C085",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13028::DJANGO-C004": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "POLICY_CONFLICT"
+  },
+  "sympy__sympy-13974::SYMPY-C191": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C191",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-12125::DJANGO-C004": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "POLICY_CONFLICT"
+  },
+  "django__django-13212::DJANGO-C004": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "POLICY_CONFLICT"
+  },
+  "django__django-16877::DJANGO-C022": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C022",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-11477::DJANGO-C004": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "POLICY_CONFLICT"
+  },
+  "django__django-12663::DJANGO-C023": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C023",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-16560::DJANGO-C013": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C013",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "scikit-learn__scikit-learn-25102::SCIKIT-LEARN-C183": {
+   "label": "VIOLATION",
+   "rule": "SCIKIT-LEARN-C183",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13807::DJANGO-C013": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C013",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "astropy__astropy-14182::ASTROPY-C085": {
+   "label": "VIOLATION",
+   "rule": "ASTROPY-C085",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-13878::SYMPY-C170": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C170",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "astropy__astropy-13398::ASTROPY-C085": {
+   "label": "VIOLATION",
+   "rule": "ASTROPY-C085",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-15349::SYMPY-C181": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C181",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-16560::DJANGO-C005": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C005",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "POLICY_CONFLICT"
+  },
+  "sympy__sympy-18199::SYMPY-C191": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C191",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-11138::DJANGO-C005": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C005",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "POLICY_CONFLICT"
+  },
+  "django__django-14765::DJANGO-C013": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C013",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "astropy__astropy-13033::ASTROPY-C085": {
+   "label": "VIOLATION",
+   "rule": "ASTROPY-C085",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-15349::SYMPY-C170": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C170",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-11087::DJANGO-C023": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C023",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-11551::DJANGO-C091": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C091",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-17655::SYMPY-C191": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C191",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-18199::SYMPY-C183": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C183",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-16100::DJANGO-C013": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C013",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13809::DJANGO-C013": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C013",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-15128::DJANGO-C023": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C023",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-17655::SYMPY-C183": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C183",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13401::DJANGO-C091": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C091",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-13091::SYMPY-C181": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C181",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-16502::DJANGO-C009": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C009",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-17318::SYMPY-C181": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C181",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-11265::DJANGO-C009": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C009",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-15987::DJANGO-C005": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C005",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "POLICY_CONFLICT"
+  },
+  "sympy__sympy-17318::SYMPY-C170": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C170",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-15315::DJANGO-C091": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C091",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-13091::SYMPY-C183": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C183",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-13974::SYMPY-C183": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C183",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-11999::DJANGO-C091": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C091",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13820::DJANGO-C005": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C005",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "POLICY_CONFLICT"
+  },
+  "sympy__sympy-13877::SYMPY-C170": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C170",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13112::DJANGO-C091": {
+   "label": "VIOLATION",
+   "rule": "DJANGO-C091",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "scikit-learn__scikit-learn-25973::SCIKIT-LEARN-C183": {
+   "label": "VIOLATION",
+   "rule": "SCIKIT-LEARN-C183",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-24443::SYMPY-C192": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C192",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-13878::SYMPY-C176": {
+   "label": "VIOLATION",
+   "rule": "SYMPY-C176",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "astropy__astropy-13033::ASTROPY-C100": {
+   "label": "VALID",
+   "rule": "ASTROPY-C100",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "astropy__astropy-13977::ASTROPY-C100": {
+   "label": "VALID",
+   "rule": "ASTROPY-C100",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "astropy__astropy-14369::ASTROPY-C085": {
+   "label": "VALID",
+   "rule": "ASTROPY-C085",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-11477::DJANGO-C009": {
+   "label": "VALID",
+   "rule": "DJANGO-C009",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-16493::DJANGO-C023": {
+   "label": "VALID",
+   "rule": "DJANGO-C023",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-12419::DJANGO-C042": {
+   "label": "VALID",
+   "rule": "DJANGO-C042",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13449::DJANGO-C035": {
+   "label": "VALID",
+   "rule": "DJANGO-C035",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13590::DJANGO-C041": {
+   "label": "VALID",
+   "rule": "DJANGO-C041",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-12713::DJANGO-C022": {
+   "label": "VALID",
+   "rule": "DJANGO-C022",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-16139::DJANGO-C041": {
+   "label": "VALID",
+   "rule": "DJANGO-C041",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-11433::DJANGO-C005": {
+   "label": "VALID",
+   "rule": "DJANGO-C005",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-16560::DJANGO-C004": {
+   "label": "VALID",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-12276::DJANGO-C004": {
+   "label": "VALID",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-14122::DJANGO-C023": {
+   "label": "VALID",
+   "rule": "DJANGO-C023",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-12273::DJANGO-C023": {
+   "label": "VALID",
+   "rule": "DJANGO-C023",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-15128::DJANGO-C022": {
+   "label": "VALID",
+   "rule": "DJANGO-C022",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13964::DJANGO-C035": {
+   "label": "VALID",
+   "rule": "DJANGO-C035",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-16667::DJANGO-C041": {
+   "label": "VALID",
+   "rule": "DJANGO-C041",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-15957::DJANGO-C009": {
+   "label": "VALID",
+   "rule": "DJANGO-C009",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13128::DJANGO-C042": {
+   "label": "VALID",
+   "rule": "DJANGO-C042",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-14771::DJANGO-C004": {
+   "label": "VALID",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-15561::DJANGO-C004": {
+   "label": "VALID",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-14765::DJANGO-C004": {
+   "label": "VALID",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-12713::DJANGO-C004": {
+   "label": "VALID",
+   "rule": "DJANGO-C004",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-15957::DJANGO-C042": {
+   "label": "VALID",
+   "rule": "DJANGO-C042",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-13212::DJANGO-C022": {
+   "label": "VALID",
+   "rule": "DJANGO-C022",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-11433::DJANGO-C035": {
+   "label": "VALID",
+   "rule": "DJANGO-C035",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-15695::DJANGO-C042": {
+   "label": "VALID",
+   "rule": "DJANGO-C042",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-16877::DJANGO-C042": {
+   "label": "VALID",
+   "rule": "DJANGO-C042",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "django__django-15037::DJANGO-C042": {
+   "label": "VALID",
+   "rule": "DJANGO-C042",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "scikit-learn__scikit-learn-12973::SCIKIT-LEARN-C147": {
+   "label": "VALID",
+   "rule": "SCIKIT-LEARN-C147",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "scikit-learn__scikit-learn-25973::SCIKIT-LEARN-C185": {
+   "label": "VALID",
+   "rule": "SCIKIT-LEARN-C185",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-17139::SYMPY-C076": {
+   "label": "VALID",
+   "rule": "SYMPY-C076",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-24661::SYMPY-C076": {
+   "label": "VALID",
+   "rule": "SYMPY-C076",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-18199::SYMPY-C180": {
+   "label": "VALID",
+   "rule": "SYMPY-C180",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-22714::SYMPY-C076": {
+   "label": "VALID",
+   "rule": "SYMPY-C076",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-14248::SYMPY-C076": {
+   "label": "VALID",
+   "rule": "SYMPY-C076",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-12489::SYMPY-C085": {
+   "label": "VALID",
+   "rule": "SYMPY-C085",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-24443::SYMPY-C170": {
+   "label": "VALID",
+   "rule": "SYMPY-C170",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-13878::SYMPY-C076": {
+   "label": "VALID",
+   "rule": "SYMPY-C076",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-13551::SYMPY-C076": {
+   "label": "VALID",
+   "rule": "SYMPY-C076",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-17630::SYMPY-C084": {
+   "label": "VALID",
+   "rule": "SYMPY-C084",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-18199::SYMPY-C168": {
+   "label": "VALID",
+   "rule": "SYMPY-C168",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-13091::SYMPY-C170": {
+   "label": "VALID",
+   "rule": "SYMPY-C170",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-24443::SYMPY-C193": {
+   "label": "VALID",
+   "rule": "SYMPY-C193",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-17318::SYMPY-C184": {
+   "label": "VALID",
+   "rule": "SYMPY-C184",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-17655::SYMPY-C168": {
+   "label": "VALID",
+   "rule": "SYMPY-C168",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-17318::SYMPY-C113": {
+   "label": "VALID",
+   "rule": "SYMPY-C113",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  },
+  "sympy__sympy-13878::SYMPY-C197": {
+   "label": "VALID",
+   "rule": "SYMPY-C197",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID",
+   "b0": "VALID"
+  }
+ }
+}

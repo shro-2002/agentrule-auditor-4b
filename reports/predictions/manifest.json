@@ -1,0 +1,27 @@
+{
+ "preds_s2_4b_simple_prompt.jsonl": {
+  "rows": 232,
+  "sha256": "9c47bc676bff14d827e9f9287c2b2cf3156d091b46e66f561fbd7d401bf36f20",
+  "derived_from_sealed_sha256": "cdc0a6604cc62fa0f67f110372dd8c5540c8b9aabd92698e838f532d7092c3df"
+ },
+ "preds_s3_4b_best_prompt.jsonl": {
+  "rows": 232,
+  "sha256": "650ced08b7686578d384eedb312fac7e78d3a30ab0c60b30dc25ece7695c026d",
+  "derived_from_sealed_sha256": "586e592b02a685378b4febde854b9c63f510c6f239dcb2ea4c239b8ef3a24bb3"
+ },
+ "preds_s3u_4b_training_format.jsonl": {
+  "rows": 232,
+  "sha256": "0998e1f97e4da8125c8455d0d59628dd6138d8bfeb2ad48ceff935518b44df7b",
+  "derived_from_sealed_sha256": "521b2c31d9f3ccda2ca611d38447fecaee1cd3275285e1a8c770d0d3c6086fd4"
+ },
+ "preds_s6_9b_best_prompt.jsonl": {
+  "rows": 232,
+  "sha256": "5f173540e073591402512530238b9370a9f5a61995864c1d5cf0549e635bc049",
+  "derived_from_sealed_sha256": "b2d9aa61756b5b3f2afe3dd1109a1f581632dad5ca241001a7e9fa8370ae454b"
+ },
+ "preds_t1_agentrule_auditor_4b.jsonl": {
+  "rows": 232,
+  "sha256": "62c85a2630501cd1f1f0122ca41509e2b045058636b5ac6226a95c18dab3d56c",
+  "derived_from_sealed_sha256": "be4815614bad115b32b2805ef085756271247ec300dee8ea474aa70685459c7f"
+ }
+}

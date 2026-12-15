@@ -1,0 +1,322 @@
+{
+ "n": 21,
+ "repos": {
+  "Project-MONAI/MONAI": 1,
+  "TheAlgorithms/C-Plus-Plus": 1,
+  "oumi-ai/oumi": 1,
+  "yt-dlp/yt-dlp": 5,
+  "fluent/fluent-bit": 6,
+  "openthread/openthread": 6,
+  "streamlit/streamlit": 1
+ },
+ "systems": {
+  "s3_4b": {
+   "hits": 0,
+   "n": 21,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.155
+   ],
+   "cluster_boot95": [
+    0.0,
+    0.0
+   ],
+   "labels": {
+    "VALID": 21
+   },
+   "parsed": 21
+  },
+  "s3u_4b": {
+   "hits": 0,
+   "n": 21,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.155
+   ],
+   "cluster_boot95": [
+    0.0,
+    0.0
+   ],
+   "labels": {
+    "VALID": 21
+   },
+   "parsed": 21
+  },
+  "t1_4b": {
+   "hits": 8,
+   "n": 21,
+   "recall": 0.381,
+   "wilson95": [
+    0.208,
+    0.591
+   ],
+   "cluster_boot95": [
+    0.133,
+    0.588
+   ],
+   "labels": {
+    "VALID": 13,
+    "POLICY_CONFLICT": 8
+   },
+   "parsed": 21
+  },
+  "s6_9b": {
+   "hits": 0,
+   "n": 21,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.155
+   ],
+   "cluster_boot95": [
+    0.0,
+    0.0
+   ],
+   "labels": {
+    "VALID": 21
+   },
+   "parsed": 20
+  }
+ },
+ "per_repo": {
+  "s3_4b": {
+   "Project-MONAI/MONAI": "0/1",
+   "TheAlgorithms/C-Plus-Plus": "0/1",
+   "fluent/fluent-bit": "0/6",
+   "openthread/openthread": "0/6",
+   "oumi-ai/oumi": "0/1",
+   "streamlit/streamlit": "0/1",
+   "yt-dlp/yt-dlp": "0/5"
+  },
+  "s3u_4b": {
+   "Project-MONAI/MONAI": "0/1",
+   "TheAlgorithms/C-Plus-Plus": "0/1",
+   "fluent/fluent-bit": "0/6",
+   "openthread/openthread": "0/6",
+   "oumi-ai/oumi": "0/1",
+   "streamlit/streamlit": "0/1",
+   "yt-dlp/yt-dlp": "0/5"
+  },
+  "t1_4b": {
+   "Project-MONAI/MONAI": "0/1",
+   "TheAlgorithms/C-Plus-Plus": "0/1",
+   "fluent/fluent-bit": "3/6",
+   "openthread/openthread": "3/6",
+   "oumi-ai/oumi": "1/1",
+   "streamlit/streamlit": "1/1",
+   "yt-dlp/yt-dlp": "0/5"
+  },
+  "s6_9b": {
+   "Project-MONAI/MONAI": "0/1",
+   "TheAlgorithms/C-Plus-Plus": "0/1",
+   "fluent/fluent-bit": "0/6",
+   "openthread/openthread": "0/6",
+   "oumi-ai/oumi": "0/1",
+   "streamlit/streamlit": "0/1",
+   "yt-dlp/yt-dlp": "0/5"
+  }
+ },
+ "paired": {
+  "t1_4b vs s3_4b": {
+   "tuned_only": 8,
+   "baseline_only": 0,
+   "sign_test_p": 0.0078
+  },
+  "t1_4b vs s3u_4b": {
+   "tuned_only": 8,
+   "baseline_only": 0,
+   "sign_test_p": 0.0078
+  },
+  "t1_4b vs s6_9b": {
+   "tuned_only": 8,
+   "baseline_only": 0,
+   "sign_test_p": 0.0078
+  }
+ },
+ "in_domain": {
+  "HE-2283425067": {
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID"
+  }
+ },
+ "conventional_policy": {
+  "s3_4b": "0/20",
+  "s3u_4b": "0/20",
+  "t1_4b": "7/20",
+  "s6_9b": "0/20"
+ },
+ "per_item": {
+  "HE-1349477275": {
+   "repo": "Project-MONAI/MONAI",
+   "comment": "https://github.com/Project-MONAI/MONAI/pull/7095#discussion_r1349477275",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-1134250765": {
+   "repo": "TheAlgorithms/C-Plus-Plus",
+   "comment": "https://github.com/TheAlgorithms/C-Plus-Plus/pull/2440#discussion_r1134250765",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-2087196025": {
+   "repo": "oumi-ai/oumi",
+   "comment": "https://github.com/oumi-ai/oumi/pull/1678#discussion_r2087196025",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID"
+  },
+  "HE-917261705": {
+   "repo": "yt-dlp/yt-dlp",
+   "comment": "https://github.com/yt-dlp/yt-dlp/pull/4314#discussion_r917261705",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-1032640330": {
+   "repo": "yt-dlp/yt-dlp",
+   "comment": "https://github.com/yt-dlp/yt-dlp/pull/5607#discussion_r1032640330",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-1365110613": {
+   "repo": "yt-dlp/yt-dlp",
+   "comment": "https://github.com/yt-dlp/yt-dlp/pull/8331#discussion_r1365110613",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-1870586337": {
+   "repo": "yt-dlp/yt-dlp",
+   "comment": "https://github.com/yt-dlp/yt-dlp/pull/11738#discussion_r1870586337",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-1884590713": {
+   "repo": "yt-dlp/yt-dlp",
+   "comment": "https://github.com/yt-dlp/yt-dlp/pull/11806#discussion_r1884590713",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-820018686": {
+   "repo": "fluent/fluent-bit",
+   "comment": "https://github.com/fluent/fluent-bit/pull/4792#discussion_r820018686",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID"
+  },
+  "HE-1023402224": {
+   "repo": "fluent/fluent-bit",
+   "comment": "https://github.com/fluent/fluent-bit/pull/6328#discussion_r1023402224",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID"
+  },
+  "HE-1308536946": {
+   "repo": "fluent/fluent-bit",
+   "comment": "https://github.com/fluent/fluent-bit/pull/7860#discussion_r1308536946",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-2091451471": {
+   "repo": "fluent/fluent-bit",
+   "comment": "https://github.com/fluent/fluent-bit/pull/10173#discussion_r2091451471",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-2231749833": {
+   "repo": "fluent/fluent-bit",
+   "comment": "https://github.com/fluent/fluent-bit/pull/10585#discussion_r2231749833",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-2356174212": {
+   "repo": "fluent/fluent-bit",
+   "comment": "https://github.com/fluent/fluent-bit/pull/10890#discussion_r2356174212",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID"
+  },
+  "HE-910619632": {
+   "repo": "openthread/openthread",
+   "comment": "https://github.com/openthread/openthread/pull/7824#discussion_r910619632",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-1554326593": {
+   "repo": "openthread/openthread",
+   "comment": "https://github.com/openthread/openthread/pull/9999#discussion_r1554326593",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID"
+  },
+  "HE-1669473801": {
+   "repo": "openthread/openthread",
+   "comment": "https://github.com/openthread/openthread/pull/10454#discussion_r1669473801",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID"
+  },
+  "HE-1919688629": {
+   "repo": "openthread/openthread",
+   "comment": "https://github.com/openthread/openthread/pull/11170#discussion_r1919688629",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-1985665449": {
+   "repo": "openthread/openthread",
+   "comment": "https://github.com/openthread/openthread/pull/11325#discussion_r1985665449",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID"
+  },
+  "HE-1999545695": {
+   "repo": "openthread/openthread",
+   "comment": "https://github.com/openthread/openthread/pull/11342#discussion_r1999545695",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "VALID",
+   "s6_9b": "VALID"
+  },
+  "HE-2283425067": {
+   "repo": "streamlit/streamlit",
+   "comment": "https://github.com/streamlit/streamlit/pull/12228#discussion_r2283425067",
+   "s3_4b": "VALID",
+   "s3u_4b": "VALID",
+   "t1_4b": "POLICY_CONFLICT",
+   "s6_9b": "VALID"
+  }
+ }
+}

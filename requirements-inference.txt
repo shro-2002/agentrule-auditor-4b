@@ -1,0 +1,6 @@
+# GPU inference with the adapter. See docs/REPRODUCIBILITY.md for which pins are verified and which are selected.
+transformers==5.26.0  # VERIFIED: pinned in the evaluated Kaggle runs (headline, baselines and release check)
+peft==0.22.0          # SELECTED: recorded in the AC-10 loader runs on the same platform; the headline run did not record it
+accelerate            # UNPINNED: version not recorded in any evaluated run
+torch                 # UNPINNED: the Kaggle image's preinstalled build was used (Python 3.13, 2x T4)
+safetensors

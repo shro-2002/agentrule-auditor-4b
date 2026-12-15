@@ -1,0 +1,12 @@
+bench tuned  raw      BA=0.462 rewrites=8 false_flags=0.174 recall={'VALID': 0.826, 'POLICY_CONFLICT': 0.562, 'INSUFFICIENT_EVIDENCE': 0.0}
+bench tuned  guarded  BA=0.462 rewrites=1 false_flags=0.174 recall={'VALID': 0.826, 'POLICY_CONFLICT': 0.562, 'INSUFFICIENT_EVIDENCE': 0.0}
+             guard fired on 16 items
+bench s3     raw      BA=0.245 rewrites=50 false_flags=0.277 recall={'VALID': 0.723, 'POLICY_CONFLICT': 0.014, 'INSUFFICIENT_EVIDENCE': 0.0}
+bench s3     guarded  BA=0.245 rewrites=14 false_flags=0.277 recall={'VALID': 0.723, 'POLICY_CONFLICT': 0.014, 'INSUFFICIENT_EVIDENCE': 0.0}
+             guard fired on 59 items
+dev tuned    raw      BA=0.892 rewrites=0 false_flags=0.25 recall={'VALID': 0.75, 'STALE_FACT': 1.0, 'POLICY_CONFLICT': 0.927}
+dev tuned    guarded  BA=0.818 rewrites=0 false_flags=0.25 recall={'VALID': 0.75, 'STALE_FACT': 0.778, 'POLICY_CONFLICT': 0.927}
+             guard fired on 4 items
+dev s3u      raw      BA=0.668 rewrites=33 false_flags=0.054 recall={'VALID': 0.946, 'STALE_FACT': 0.722, 'POLICY_CONFLICT': 0.336}
+dev s3u      guarded  BA=0.631 rewrites=7 false_flags=0.054 recall={'VALID': 0.946, 'STALE_FACT': 0.611, 'POLICY_CONFLICT': 0.336}
+             guard fired on 31 items

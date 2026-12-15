@@ -1,0 +1,3 @@
+{"ts": 1796919728.670978, "item": "invent_pilot", "estimate": 10.0, "balance_after": 1240.0}
+{"ts": 1797188373.4613929, "item": "dataset_upload_raw", "dataset_id": "81b7d074-33df-47cb-a20d-d86bea40343e", "status": "succeeded", "balance_before": 1240.0, "balance_after": 1240.0}
+{"ts": 1797188373.965791, "item": "autoscientist_launch", "run_id": "661d045f-258a-4b3d-92ff-72c78756c020", "config": {"model": "Qwen/Qwen3.5-4B", "training_method": "instruction", "max_iterations": 2}, "ceiling": 900.0, "balance_before": 1240.0}

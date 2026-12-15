@@ -1,0 +1,15 @@
+AgentRule-Auditor-4B (LoRA adapter)
+
+Base model: Qwen/Qwen3.5-4B, Copyright 2026 Alibaba Cloud, Apache License 2.0 (https://huggingface.co/Qwen/Qwen3.5-4B).
+The base model is not redistributed here. This adapter modifies the base model's behaviour through LoRA weights trained
+with Adaption AutoScientist (run 661d045f-258a-4b3d-92ff-72c78756c020) for the Adaption Adaptive Intelligence Challenge.
+
+Change to the exported files: adapter_config.json "base_model_name_or_path" was changed from
+"togethercomputer/Qwen3.5-4B" (the Together-hosted copy used by the training platform) to "Qwen/Qwen3.5-4B".
+No other exported file was changed; the weights are byte-identical to the export (SHA-256 adac0ecc...3bb83c).
+
+prompts.py renders the model input; load_adapter.py, guard.py and demo.py are original code under Apache-2.0.
+
+The adapter weights are released under Apache-2.0, the base model's licence. The open-weight release on Hugging Face
+and Kaggle is required by the rules of the Adaption-organised Adaptive Intelligence Challenge. Adaption's Terms of
+Service do not specify a licence for exported weights; if Adaption states different terms, this notice will be updated.
