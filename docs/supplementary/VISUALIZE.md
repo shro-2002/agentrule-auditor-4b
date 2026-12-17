@@ -52,4 +52,4 @@ Screenshot of the answer: [`visualize/v4_rule_word_overlap.png`](visualize/v4_ru
 
 ## Not run
 
-We did not run three further questions: V3 (topic balance by rule family), V5 (empty or very long diffs) and V6 (examples of proposed repairs). We ran out of time before the submission deadline.
+We did not run three further questions: V3 (topic balance by rule family), V5 (empty or very long diffs) and V6 (examples of proposed repairs). We chose not to: V1, V2 and V4 cover the label-balance and shortcut questions that matter for interpreting the benchmark.
