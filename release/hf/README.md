@@ -139,6 +139,12 @@ We tried to replace AI-written labels with real human evidence: code-review comm
 - None of the remaining human comments on agent instruction files yielded a verifiable example.
 - These items were not used for training. Details: `docs/supplementary/` in the project repository.
 
+**Training-data audit (Adaption Visualize, after training):**
+- The V1 training set has no `INSUFFICIENT_EVIDENCE` examples.
+- Path-check lines appear only on `STALE_FACT` rows, so that cue alone predicts the label.
+- Rule-word overlap does not separate violations from compliant rows (p = 0.56).
+- Details: `docs/supplementary/VISUALIZE.md` in the project repository.
+
 ## Iterative adaptation and model selection (supplementary; this model is V1)
 
 After release preparation we diagnosed a source-label confound in this model's training data:

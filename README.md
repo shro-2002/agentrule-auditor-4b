@@ -38,6 +38,12 @@ It is a LoRA adapter for Qwen/Qwen3.5-4B, trained with Adaption AutoScientist fo
 - **Caveats:** the sample is positive-only. Applicability was AI-adjudicated by a single rater (Claude). 17 of the 21 items come from 3 repositories, and 20 of 21 cite contributor style guides rather than agent instruction files.
 - **Details:** [docs/supplementary/HUMAN_EVIDENCE_EVAL.md](docs/supplementary/HUMAN_EVIDENCE_EVAL.md).
 
+**Training-data audit with Adaption Visualize (after training).**
+- It confirmed the label counts (1,328 rows, with no `INSUFFICIENT_EVIDENCE` examples).
+- It confirmed the disclosed shortcut: path-check lines appear only on `STALE_FACT` rows.
+- It found no rule-word overlap shortcut between violations and compliant rows (p = 0.56).
+- **Details:** [docs/supplementary/VISUALIZE.md](docs/supplementary/VISUALIZE.md).
+
 **Model selection: a second model (V2) was trained and rejected.**
 - **Where V2 improved:** on a fresh, mostly transformed evaluation set, V2 reached 0.924 balanced accuracy (V1: 0.591) and 0 rule rewrites.
 - **Failed pre-registered criteria:**
