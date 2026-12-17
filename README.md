@@ -6,6 +6,13 @@ It is a **research prototype for human-assisted repository policy auditing**. It
 
 It is a LoRA adapter for Qwen/Qwen3.5-4B, trained with Adaption AutoScientist for the Adaption Adaptive Intelligence Challenge. The adapter is released under Apache-2.0, the base model's licence. One licensing question is noted under [Licensing](#licensing).
 
+**Release links:**
+- **Code and docs (the "project repository"):** https://github.com/shro-2002/agentrule-auditor-4b
+- **Model on Hugging Face:** https://huggingface.co/shro-2002/AgentRule-Auditor-4B
+- **Model on Kaggle:** https://www.kaggle.com/models/sonika20000002/agentrule-auditor-4b
+- **Benchmark dataset on Kaggle:** https://www.kaggle.com/datasets/sonika20000002/agentrule-auditor-bench
+- **Reproduction notebook on Kaggle:** https://www.kaggle.com/code/sonika20000002/agentrule-auditor-4b-eval
+
 ## Results at a glance
 
 **Primary: frozen benchmark, 232 real items from 172 public repositories, none seen in training.** Reference labels were written by an AI annotator (OpenAI Codex), not by humans.

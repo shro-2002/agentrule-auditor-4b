@@ -22,6 +22,13 @@ Output is JSON: `{"label", "evidence", "repair"}`.
 
 **Licence: Apache-2.0**, the base model's licence. Releasing the weights openly on Hugging Face and Kaggle is required by the rules of the Adaption-organised challenge it was trained for. One question remains open: Adaption's terms do not state which licence applies to exported weights. See [Licence](#licence).
 
+**Release links:**
+- **Code and docs (the "project repository"):** https://github.com/shro-2002/agentrule-auditor-4b
+- **Model on Hugging Face:** https://huggingface.co/shro-2002/AgentRule-Auditor-4B
+- **Model on Kaggle:** https://www.kaggle.com/models/sonika20000002/agentrule-auditor-4b
+- **Benchmark dataset on Kaggle:** https://www.kaggle.com/datasets/sonika20000002/agentrule-auditor-bench
+- **Reproduction notebook on Kaggle:** https://www.kaggle.com/code/sonika20000002/agentrule-auditor-4b-eval
+
 ## Headline result: frozen real-world benchmark (primary)
 
 The benchmark has **232 real items from 172 public repositories, none seen in training**:

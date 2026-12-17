@@ -14,7 +14,14 @@ tags: [code-review, agents-md, claude-md, instruction-files, benchmark]
 
 232 real items from 172 public repositories. Each item pairs one rule from an AI-agent instruction file (`AGENTS.md`, `CLAUDE.md`, …) with one code change, and asks whether the change breaks the rule.
 
-It was built to evaluate AgentRule-Auditor-4B. The model and the project repository will be linked here once published.
+It was built to evaluate AgentRule-Auditor-4B. Links to the model and the project repository are below.
+
+**Release links:**
+- **Code and docs (the "project repository"):** https://github.com/shro-2002/agentrule-auditor-4b
+- **Model on Hugging Face:** https://huggingface.co/shro-2002/AgentRule-Auditor-4B
+- **Model on Kaggle:** https://www.kaggle.com/models/sonika20000002/agentrule-auditor-4b
+- **Benchmark dataset on Kaggle:** https://www.kaggle.com/datasets/sonika20000002/agentrule-auditor-bench
+- **Reproduction notebook on Kaggle:** https://www.kaggle.com/code/sonika20000002/agentrule-auditor-4b-eval
 
 ## Reference labels are AI-generated, not human-validated
 

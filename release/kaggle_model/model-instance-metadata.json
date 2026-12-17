@@ -8,7 +8,7 @@
  "licenseName": "Apache 2.0",
  "fineTunable": false,
  "trainingData": [],
- "modelInstanceType": "Adapter",
+ "modelInstanceType": "ExternalVariant",
  "baseModelInstanceId": 0,
  "externalBaseModelUrl": "https://huggingface.co/Qwen/Qwen3.5-4B"
 }
